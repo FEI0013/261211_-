@@ -1,0 +1,4 @@
+Glyphicons Halflings — https://glyphicons.com/
+Bundled unchanged with Bootstrap 3.4.1. The official Bootstrap documentation makes these bundled glyphs available for Bootstrap free of cost and requests a link back to Glyphicons where possible.
+https://getbootstrap.com/docs/3.4/components/#glyphicons
+Only the original WOFF2 font is used; Bootstrap CSS/JS are not executed.

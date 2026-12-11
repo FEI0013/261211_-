@@ -1,0 +1,3707 @@
+[
+  {
+    "name": "@babel/code-frame",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-code-frame",
+    "files": [
+      "licenses/@babel__code-frame@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/compat-data",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://github.com/babel/babel#readme",
+    "files": [
+      "licenses/@babel__compat-data@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/core",
+    "versions": [
+      "7.29.13"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-core",
+    "files": [
+      "licenses/@babel__core@7.29.13/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/generator",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-generator",
+    "files": [
+      "licenses/@babel__generator@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-compilation-targets",
+    "versions": [
+      "7.29.13"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://github.com/babel/babel#readme",
+    "files": [
+      "licenses/@babel__helper-compilation-targets@7.29.13/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-globals",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://github.com/babel/babel#readme",
+    "files": [
+      "licenses/@babel__helper-globals@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-module-imports",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-module-imports",
+    "files": [
+      "licenses/@babel__helper-module-imports@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-module-transforms",
+    "versions": [
+      "7.29.14"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-module-transforms",
+    "files": [
+      "licenses/@babel__helper-module-transforms@7.29.14/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-plugin-utils",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-plugin-utils",
+    "files": [
+      "licenses/@babel__helper-plugin-utils@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-string-parser",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-string-parser",
+    "files": [
+      "licenses/@babel__helper-string-parser@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-validator-identifier",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://github.com/babel/babel#readme",
+    "files": [
+      "licenses/@babel__helper-validator-identifier@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-validator-option",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://github.com/babel/babel#readme",
+    "files": [
+      "licenses/@babel__helper-validator-option@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helpers",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-helpers",
+    "files": [
+      "licenses/@babel__helpers@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/parser",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-parser",
+    "files": [
+      "licenses/@babel__parser@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-proposal-export-namespace-from",
+    "versions": [
+      "7.18.9"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-plugin-proposal-export-namespace-from",
+    "files": [
+      "licenses/@babel__plugin-proposal-export-namespace-from@7.18.9/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-syntax-dynamic-import",
+    "versions": [
+      "7.8.3"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/babel/babel/tree/master#readme",
+    "files": [
+      "licenses/@babel__plugin-syntax-dynamic-import@7.8.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-syntax-export-namespace-from",
+    "versions": [
+      "7.8.3"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/babel/babel/tree/master#readme",
+    "files": [
+      "licenses/@babel__plugin-syntax-export-namespace-from@7.8.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-transform-modules-commonjs",
+    "versions": [
+      "7.29.14"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-plugin-transform-modules-commonjs",
+    "files": [
+      "licenses/@babel__plugin-transform-modules-commonjs@7.29.14/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/template",
+    "versions": [
+      "7.29.7"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-template",
+    "files": [
+      "licenses/@babel__template@7.29.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/traverse",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-traverse",
+    "files": [
+      "licenses/@babel__traverse@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/types",
+    "versions": [
+      "7.29.15"
+    ],
+    "license": "MIT",
+    "author": "The Babel Team",
+    "homepage": "https://babel.dev/docs/en/next/babel-types",
+    "files": [
+      "licenses/@babel__types@7.29.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@emotion/is-prop-valid",
+    "versions": [
+      "1.4.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/emotion-js/emotion/tree/main#readme",
+    "files": [
+      "licenses/@emotion__is-prop-valid@1.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@emotion/memoize",
+    "versions": [
+      "0.9.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/emotion-js/emotion/tree/main#readme",
+    "files": [
+      "licenses/@emotion__memoize@0.9.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@fast-csv/format",
+    "versions": [
+      "4.3.5"
+    ],
+    "license": "MIT",
+    "author": "doug-martin",
+    "homepage": "http://c2fo.github.com/fast-csv/packages/format",
+    "files": [
+      "licenses/@fast-csv__format@4.3.5/LICENSE"
+    ]
+  },
+  {
+    "name": "@fast-csv/parse",
+    "versions": [
+      "4.3.6"
+    ],
+    "license": "MIT",
+    "author": "doug-martin",
+    "homepage": "http://c2fo.github.com/fast-csv/packages/parse",
+    "files": [
+      "licenses/@fast-csv__parse@4.3.6/LICENSE"
+    ]
+  },
+  {
+    "name": "@floating-ui/core",
+    "versions": [
+      "1.8.0"
+    ],
+    "license": "MIT",
+    "author": "atomiks",
+    "homepage": "https://floating-ui.com",
+    "files": [
+      "licenses/@floating-ui__core@1.8.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@floating-ui/dom",
+    "versions": [
+      "1.8.0"
+    ],
+    "license": "MIT",
+    "author": "atomiks",
+    "homepage": "https://floating-ui.com",
+    "files": [
+      "licenses/@floating-ui__dom@1.8.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@floating-ui/utils",
+    "versions": [
+      "0.2.12"
+    ],
+    "license": "MIT",
+    "author": "atomiks",
+    "homepage": "https://floating-ui.com",
+    "files": [
+      "licenses/@floating-ui__utils@0.2.12/LICENSE"
+    ]
+  },
+  {
+    "name": "@glideapps/glide-data-grid",
+    "versions": [
+      "6.0.3"
+    ],
+    "license": "MIT",
+    "author": "Glide",
+    "homepage": "https://grid.glideapps.com",
+    "files": [
+      "licenses/@glideapps__glide-data-grid@6.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/gen-mapping",
+    "versions": [
+      "0.3.13"
+    ],
+    "license": "MIT",
+    "author": "Justin Ridgewell",
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping",
+    "files": [
+      "licenses/@jridgewell__gen-mapping@0.3.13/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/remapping",
+    "versions": [
+      "2.3.5"
+    ],
+    "license": "MIT",
+    "author": "Justin Ridgewell",
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping",
+    "files": [
+      "licenses/@jridgewell__remapping@2.3.5/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/resolve-uri",
+    "versions": [
+      "3.1.3"
+    ],
+    "license": "MIT",
+    "author": "Justin Ridgewell",
+    "homepage": "https://github.com/jridgewell/resolve-uri#readme",
+    "files": [
+      "licenses/@jridgewell__resolve-uri@3.1.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/sourcemap-codec",
+    "versions": [
+      "1.6.0"
+    ],
+    "license": "MIT",
+    "author": "Justin Ridgewell",
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec",
+    "files": [
+      "licenses/@jridgewell__sourcemap-codec@1.6.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/trace-mapping",
+    "versions": [
+      "0.3.31"
+    ],
+    "license": "MIT",
+    "author": "Justin Ridgewell",
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+    "files": [
+      "licenses/@jridgewell__trace-mapping@0.3.31/LICENSE"
+    ]
+  },
+  {
+    "name": "@linaria/core",
+    "versions": [
+      "4.5.4"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/callstack/linaria#readme",
+    "files": [
+      "licenses/@linaria__core@4.5.4/LICENSE"
+    ]
+  },
+  {
+    "name": "@linaria/logger",
+    "versions": [
+      "4.5.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/callstack/linaria#readme",
+    "files": [
+      "licenses/@linaria__logger@4.5.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@linaria/react",
+    "versions": [
+      "4.5.4"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/callstack/linaria#readme",
+    "files": [
+      "licenses/@linaria__react@4.5.4/LICENSE"
+    ]
+  },
+  {
+    "name": "@linaria/tags",
+    "versions": [
+      "4.5.4"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/callstack/linaria#readme",
+    "files": [
+      "licenses/@linaria__tags@4.5.4/LICENSE"
+    ]
+  },
+  {
+    "name": "@linaria/utils",
+    "versions": [
+      "4.5.3"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/callstack/linaria#readme",
+    "files": [
+      "licenses/@linaria__utils@4.5.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@tiptap/core",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__core@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-blockquote",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-blockquote@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-bold",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-bold@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-bubble-menu",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-bubble-menu@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-bullet-list",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-bullet-list@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-code",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-code@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-code-block",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-code-block@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-document",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-document@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-dropcursor",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-dropcursor@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-floating-menu",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-floating-menu@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-gapcursor",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-gapcursor@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-hard-break",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-hard-break@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-heading",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-heading@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-horizontal-rule",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-horizontal-rule@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-image",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-image@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-italic",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-italic@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-link",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-link@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-list",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-list@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-list-item",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-list-item@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-list-keymap",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-list-keymap@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-ordered-list",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-ordered-list@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-paragraph",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-paragraph@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-strike",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-strike@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-table",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-table@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-text",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-text@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-text-align",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-text-align@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-text-style",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-text-style@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extension-underline",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extension-underline@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/extensions",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__extensions@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/pm",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__pm@3.35.0/LICENSE"
+    ]
+  },
+  {
+    "name": "@tiptap/react",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__react@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@tiptap/starter-kit",
+    "versions": [
+      "3.35.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://tiptap.dev",
+    "files": [
+      "licenses/@tiptap__starter-kit@3.35.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@types/node",
+    "versions": [
+      "14.18.63"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node",
+    "files": [
+      "licenses/@types__node@14.18.63/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/prop-types",
+    "versions": [
+      "15.7.15"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/prop-types",
+    "files": [
+      "licenses/@types__prop-types@15.7.15/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/react",
+    "versions": [
+      "18.3.32"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
+    "files": [
+      "licenses/@types__react@18.3.32/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/react-dom",
+    "versions": [
+      "18.3.7"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-dom",
+    "files": [
+      "licenses/@types__react-dom@18.3.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/trusted-types",
+    "versions": [
+      "2.0.7"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/trusted-types",
+    "files": [
+      "licenses/@types__trusted-types@2.0.7/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/use-sync-external-store",
+    "versions": [
+      "0.0.6"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/use-sync-external-store",
+    "files": [
+      "licenses/@types__use-sync-external-store@0.0.6/LICENSE"
+    ]
+  },
+  {
+    "name": "archiver",
+    "versions": [
+      "5.3.2"
+    ],
+    "license": "MIT",
+    "author": "Chris Talkington",
+    "homepage": "https://github.com/archiverjs/node-archiver",
+    "files": [
+      "licenses/archiver@5.3.2/LICENSE"
+    ]
+  },
+  {
+    "name": "archiver-utils",
+    "versions": [
+      "2.1.0",
+      "3.0.4"
+    ],
+    "license": "MIT",
+    "author": "Chris Talkington",
+    "homepage": "https://github.com/archiverjs/archiver-utils#readme",
+    "files": [
+      "licenses/archiver-utils@2.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "array-buffer-byte-length",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/array-buffer-byte-length#readme",
+    "files": [
+      "licenses/array-buffer-byte-length@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "arraybuffer.prototype.slice",
+    "versions": [
+      "1.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/ArrayBuffer.prototype.slice#readme",
+    "files": [
+      "licenses/arraybuffer.prototype.slice@1.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "async",
+    "versions": [
+      "3.2.6"
+    ],
+    "license": "MIT",
+    "author": "Caolan McMahon",
+    "homepage": "https://caolan.github.io/async/",
+    "files": [
+      "licenses/async@3.2.6/LICENSE"
+    ]
+  },
+  {
+    "name": "async-function",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harbamd",
+    "homepage": "https://github.com/ljharb/async-function#readme",
+    "files": [
+      "licenses/async-function@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "available-typed-arrays",
+    "versions": [
+      "1.0.7"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/available-typed-arrays#readme",
+    "files": [
+      "licenses/available-typed-arrays@1.0.7/LICENSE"
+    ]
+  },
+  {
+    "name": "babel-merge",
+    "versions": [
+      "3.0.0"
+    ],
+    "license": "MIT",
+    "author": "Eli Perelman",
+    "homepage": "https://github.com/neutrinojs/babel-merge#readme",
+    "files": [
+      "licenses/babel-merge@3.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "balanced-match",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Julian Gruber",
+    "homepage": "https://github.com/juliangruber/balanced-match",
+    "files": [
+      "licenses/balanced-match@1.0.2/LICENSE.md"
+    ]
+  },
+  {
+    "name": "base64-js",
+    "versions": [
+      "1.5.1"
+    ],
+    "license": "MIT",
+    "author": "T. Jameson Little",
+    "homepage": "https://github.com/beatgammit/base64-js",
+    "files": [
+      "licenses/base64-js@1.5.1/LICENSE"
+    ]
+  },
+  {
+    "name": "baseline-browser-mapping",
+    "versions": [
+      "2.11.39"
+    ],
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/web-platform-dx/baseline-browser-mapping#readme",
+    "files": [
+      "licenses/baseline-browser-mapping@2.11.39/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "big-integer",
+    "versions": [
+      "1.6.52"
+    ],
+    "license": "Unlicense",
+    "author": "Peter Olson",
+    "homepage": "https://github.com/peterolson/BigInteger.js#readme",
+    "files": [
+      "licenses/big-integer@1.6.52/LICENSE"
+    ]
+  },
+  {
+    "name": "binary",
+    "versions": [
+      "0.3.0"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/substack/node-binary#readme",
+    "files": []
+  },
+  {
+    "name": "bl",
+    "versions": [
+      "4.1.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/rvagg/bl",
+    "files": [
+      "licenses/bl@4.1.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "bluebird",
+    "versions": [
+      "3.4.7"
+    ],
+    "license": "MIT",
+    "author": "Petka Antonov",
+    "homepage": "https://github.com/petkaantonov/bluebird",
+    "files": [
+      "licenses/bluebird@3.4.7/LICENSE"
+    ]
+  },
+  {
+    "name": "brace-expansion",
+    "versions": [
+      "1.1.22",
+      "2.1.8"
+    ],
+    "license": "MIT",
+    "author": "Julian Gruber",
+    "homepage": "https://github.com/juliangruber/brace-expansion",
+    "files": [
+      "licenses/brace-expansion@1.1.22/LICENSE"
+    ]
+  },
+  {
+    "name": "browserslist",
+    "versions": [
+      "4.29.6"
+    ],
+    "license": "MIT",
+    "author": "Andrey Sitnik",
+    "homepage": "https://github.com/browserslist/browserslist#readme",
+    "files": [
+      "licenses/browserslist@4.29.6/LICENSE"
+    ]
+  },
+  {
+    "name": "buffer",
+    "versions": [
+      "5.7.1"
+    ],
+    "license": "MIT",
+    "author": "Feross Aboukhadijeh",
+    "homepage": "https://github.com/feross/buffer",
+    "files": [
+      "licenses/buffer@5.7.1/LICENSE"
+    ]
+  },
+  {
+    "name": "buffer-crc32",
+    "versions": [
+      "0.2.13"
+    ],
+    "license": "MIT",
+    "author": "Brian J. Brennan",
+    "homepage": "https://github.com/brianloveswords/buffer-crc32",
+    "files": [
+      "licenses/buffer-crc32@0.2.13/LICENSE"
+    ]
+  },
+  {
+    "name": "buffer-indexof-polyfill",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "https://github.com/sarosia",
+    "homepage": "https://github.com/sarosia/buffer-indexof-polyfill#readme",
+    "files": [
+      "licenses/buffer-indexof-polyfill@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "buffers",
+    "versions": [
+      "0.1.1"
+    ],
+    "license": "Unknown",
+    "author": "James Halliday",
+    "homepage": "https://github.com/substack/node-buffers#readme",
+    "files": []
+  },
+  {
+    "name": "call-bind",
+    "versions": [
+      "1.0.9"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/call-bind#readme",
+    "files": [
+      "licenses/call-bind@1.0.9/LICENSE"
+    ]
+  },
+  {
+    "name": "call-bind-apply-helpers",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/call-bind-apply-helpers#readme",
+    "files": [
+      "licenses/call-bind-apply-helpers@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "call-bound",
+    "versions": [
+      "1.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/call-bound#readme",
+    "files": [
+      "licenses/call-bound@1.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "caniuse-lite",
+    "versions": [
+      "1.0.30001828"
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Ben Briggs",
+    "homepage": "https://github.com/browserslist/caniuse-lite#readme",
+    "files": [
+      "licenses/caniuse-lite@1.0.30001828/LICENSE"
+    ]
+  },
+  {
+    "name": "canvas-hypertxt",
+    "versions": [
+      "1.0.3"
+    ],
+    "license": "MIT",
+    "author": "Glide",
+    "homepage": "https://github.com/glideapps/canvas-hypertxt#readme",
+    "files": [
+      "licenses/canvas-hypertxt@1.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "chainsaw",
+    "versions": [
+      "0.1.0"
+    ],
+    "license": "MIT/X11",
+    "author": "James Halliday",
+    "homepage": "https://github.com/substack/node-chainsaw#readme",
+    "files": []
+  },
+  {
+    "name": "classnames",
+    "versions": [
+      "2.5.1"
+    ],
+    "license": "MIT",
+    "author": "Jed Watson",
+    "homepage": "https://github.com/JedWatson/classnames#readme",
+    "files": [
+      "licenses/classnames@2.5.1/LICENSE"
+    ]
+  },
+  {
+    "name": "compress-commons",
+    "versions": [
+      "4.1.2"
+    ],
+    "license": "MIT",
+    "author": "Chris Talkington",
+    "homepage": "https://github.com/archiverjs/node-compress-commons",
+    "files": [
+      "licenses/compress-commons@4.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "concat-map",
+    "versions": [
+      "0.0.1"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/substack/node-concat-map#readme",
+    "files": [
+      "licenses/concat-map@0.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "convert-source-map",
+    "versions": [
+      "2.0.0"
+    ],
+    "license": "MIT",
+    "author": "Thorsten Lorenz",
+    "homepage": "https://github.com/thlorenz/convert-source-map",
+    "files": [
+      "licenses/convert-source-map@2.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "core-util-is",
+    "versions": [
+      "1.0.3"
+    ],
+    "license": "MIT",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/core-util-is#readme",
+    "files": [
+      "licenses/core-util-is@1.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "crc-32",
+    "versions": [
+      "1.2.2"
+    ],
+    "license": "Apache-2.0",
+    "author": "sheetjs",
+    "homepage": "https://sheetjs.com/",
+    "files": [
+      "licenses/crc-32@1.2.2/LICENSE"
+    ]
+  },
+  {
+    "name": "crc32-stream",
+    "versions": [
+      "4.0.3"
+    ],
+    "license": "MIT",
+    "author": "Chris Talkington",
+    "homepage": "https://github.com/archiverjs/node-crc32-stream",
+    "files": [
+      "licenses/crc32-stream@4.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "csstype",
+    "versions": [
+      "3.2.4"
+    ],
+    "license": "MIT",
+    "author": "Fredrik Nicol",
+    "homepage": "https://github.com/frenic/csstype#readme",
+    "files": [
+      "licenses/csstype@3.2.4/LICENSE"
+    ]
+  },
+  {
+    "name": "data-view-buffer",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/data-view-buffer#readme",
+    "files": [
+      "licenses/data-view-buffer@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "data-view-byte-length",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/data-view-byte-length#readme",
+    "files": [
+      "licenses/data-view-byte-length@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "data-view-byte-offset",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/data-view-byte-offset#readme",
+    "files": [
+      "licenses/data-view-byte-offset@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "dayjs",
+    "versions": [
+      "1.11.23"
+    ],
+    "license": "MIT",
+    "author": "iamkun",
+    "homepage": "https://day.js.org",
+    "files": [
+      "licenses/dayjs@1.11.23/LICENSE"
+    ]
+  },
+  {
+    "name": "debug",
+    "versions": [
+      "4.4.3"
+    ],
+    "license": "MIT",
+    "author": "Josh Junon",
+    "homepage": "https://github.com/debug-js/debug#readme",
+    "files": [
+      "licenses/debug@4.4.3/LICENSE"
+    ]
+  },
+  {
+    "name": "deepmerge",
+    "versions": [
+      "2.2.1"
+    ],
+    "license": "MIT",
+    "author": "Nick Fisher",
+    "homepage": "https://github.com/KyleAMathews/deepmerge",
+    "files": [
+      "licenses/deepmerge@2.2.1/license.txt"
+    ]
+  },
+  {
+    "name": "define-data-property",
+    "versions": [
+      "1.1.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/define-data-property#readme",
+    "files": [
+      "licenses/define-data-property@1.1.4/LICENSE"
+    ]
+  },
+  {
+    "name": "define-properties",
+    "versions": [
+      "1.2.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/define-properties#readme",
+    "files": [
+      "licenses/define-properties@1.2.1/LICENSE"
+    ]
+  },
+  {
+    "name": "dompurify",
+    "versions": [
+      "3.5.0"
+    ],
+    "license": "(MPL-2.0 OR Apache-2.0)",
+    "author": "Dr.-Ing. Mario Heiderich, Cure53",
+    "homepage": "https://github.com/cure53/DOMPurify",
+    "files": [
+      "licenses/dompurify@3.5.0/LICENSE",
+      "licenses/dompurify@3.5.0/LICENSE-MPL"
+    ]
+  },
+  {
+    "name": "dunder-proto",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/dunder-proto#readme",
+    "files": [
+      "licenses/dunder-proto@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "duplexer2",
+    "versions": [
+      "0.1.4"
+    ],
+    "license": "BSD-3-Clause",
+    "author": "Conrad Pankoff",
+    "homepage": "https://github.com/deoxxa/duplexer2#readme",
+    "files": [
+      "licenses/duplexer2@0.1.4/LICENSE.md"
+    ]
+  },
+  {
+    "name": "echarts",
+    "versions": [
+      "6.1.0"
+    ],
+    "license": "Apache-2.0",
+    "author": "",
+    "homepage": "https://echarts.apache.org",
+    "files": [
+      "licenses/echarts@6.1.0/LICENSE",
+      "licenses/echarts@6.1.0/NOTICE",
+      "licenses/echarts@6.1.0/licenses/LICENSE-d3"
+    ]
+  },
+  {
+    "name": "electron-to-chromium",
+    "versions": [
+      "1.5.494"
+    ],
+    "license": "ISC",
+    "author": "Kilian Valkhof",
+    "homepage": "https://github.com/Kilian/electron-to-chromium#readme",
+    "files": [
+      "licenses/electron-to-chromium@1.5.494/LICENSE"
+    ]
+  },
+  {
+    "name": "end-of-stream",
+    "versions": [
+      "1.4.5"
+    ],
+    "license": "MIT",
+    "author": "Mathias Buus",
+    "homepage": "https://github.com/mafintosh/end-of-stream",
+    "files": [
+      "licenses/end-of-stream@1.4.5/LICENSE"
+    ]
+  },
+  {
+    "name": "es-abstract",
+    "versions": [
+      "1.24.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-abstract#readme",
+    "files": [
+      "licenses/es-abstract@1.24.2/LICENSE"
+    ]
+  },
+  {
+    "name": "es-abstract-get",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-abstract-get#readme",
+    "files": [
+      "licenses/es-abstract-get@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "es-define-property",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-define-property#readme",
+    "files": [
+      "licenses/es-define-property@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "es-errors",
+    "versions": [
+      "1.3.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-errors#readme",
+    "files": [
+      "licenses/es-errors@1.3.0/LICENSE"
+    ]
+  },
+  {
+    "name": "es-object-atoms",
+    "versions": [
+      "1.1.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-object-atoms#readme",
+    "files": [
+      "licenses/es-object-atoms@1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "es-set-tostringtag",
+    "versions": [
+      "2.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/es-set-tostringtag#readme",
+    "files": [
+      "licenses/es-set-tostringtag@2.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "es-to-primitive",
+    "versions": [
+      "1.3.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/es-to-primitive#readme",
+    "files": [
+      "licenses/es-to-primitive@1.3.4/LICENSE"
+    ]
+  },
+  {
+    "name": "escalade",
+    "versions": [
+      "3.2.0"
+    ],
+    "license": "MIT",
+    "author": "Luke Edwards",
+    "homepage": "https://github.com/lukeed/escalade#readme",
+    "files": [
+      "licenses/escalade@3.2.0/license"
+    ]
+  },
+  {
+    "name": "exceljs",
+    "versions": [
+      "4.4.0"
+    ],
+    "license": "MIT",
+    "author": "Guyon Roche",
+    "homepage": "https://github.com/exceljs/exceljs#readme",
+    "files": [
+      "licenses/exceljs@4.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "fast-csv",
+    "versions": [
+      "4.3.6"
+    ],
+    "license": "MIT",
+    "author": "Doug Martin",
+    "homepage": "http://c2fo.github.com/fast-csv",
+    "files": [
+      "licenses/fast-csv@4.3.6/LICENSE"
+    ]
+  },
+  {
+    "name": "fast-equals",
+    "versions": [
+      "5.4.5"
+    ],
+    "license": "MIT",
+    "author": "Tony Quetano",
+    "homepage": "https://github.com/planttheidea/fast-equals#readme",
+    "files": [
+      "licenses/fast-equals@5.4.5/LICENSE"
+    ]
+  },
+  {
+    "name": "find-up",
+    "versions": [
+      "5.0.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/find-up#readme",
+    "files": [
+      "licenses/find-up@5.0.0/license"
+    ]
+  },
+  {
+    "name": "for-each",
+    "versions": [
+      "0.3.5"
+    ],
+    "license": "MIT",
+    "author": "Raynos",
+    "homepage": "https://github.com/Raynos/for-each",
+    "files": [
+      "licenses/for-each@0.3.5/LICENSE"
+    ]
+  },
+  {
+    "name": "fs-constants",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Mathias Buus",
+    "homepage": "https://github.com/mafintosh/fs-constants",
+    "files": [
+      "licenses/fs-constants@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "fs.realpath",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/fs.realpath#readme",
+    "files": [
+      "licenses/fs.realpath@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "fstream",
+    "versions": [
+      "1.0.12"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/npm/fstream#readme",
+    "files": [
+      "licenses/fstream@1.0.12/LICENSE"
+    ]
+  },
+  {
+    "name": "function-bind",
+    "versions": [
+      "1.1.2"
+    ],
+    "license": "MIT",
+    "author": "Raynos",
+    "homepage": "https://github.com/Raynos/function-bind",
+    "files": [
+      "licenses/function-bind@1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "function.prototype.name",
+    "versions": [
+      "1.2.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/Function.prototype.name#readme",
+    "files": [
+      "licenses/function.prototype.name@1.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "functions-have-names",
+    "versions": [
+      "1.2.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/functions-have-names#readme",
+    "files": [
+      "licenses/functions-have-names@1.2.3/LICENSE"
+    ]
+  },
+  {
+    "name": "generator-function",
+    "versions": [
+      "2.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harbamd",
+    "homepage": "https://github.com/TimothyGu/generator-function#readme",
+    "files": [
+      "licenses/generator-function@2.0.1/LICENSE.md"
+    ]
+  },
+  {
+    "name": "gensync",
+    "versions": [
+      "1.0.0-beta.2"
+    ],
+    "license": "MIT",
+    "author": "Logan Smyth",
+    "homepage": "https://github.com/loganfsmyth/gensync",
+    "files": [
+      "licenses/gensync@1.0.0-beta.2/LICENSE"
+    ]
+  },
+  {
+    "name": "get-intrinsic",
+    "versions": [
+      "1.3.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/get-intrinsic#readme",
+    "files": [
+      "licenses/get-intrinsic@1.3.0/LICENSE"
+    ]
+  },
+  {
+    "name": "get-proto",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/get-proto#readme",
+    "files": [
+      "licenses/get-proto@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "get-symbol-description",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/get-symbol-description#readme",
+    "files": [
+      "licenses/get-symbol-description@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "glob",
+    "versions": [
+      "7.2.3"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/node-glob#readme",
+    "files": [
+      "licenses/glob@7.2.3/LICENSE"
+    ]
+  },
+  {
+    "name": "globalthis",
+    "versions": [
+      "1.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/System.global#readme",
+    "files": [
+      "licenses/globalthis@1.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "gopd",
+    "versions": [
+      "1.2.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/gopd#readme",
+    "files": [
+      "licenses/gopd@1.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "graceful-fs",
+    "versions": [
+      "4.2.12"
+    ],
+    "license": "BlueOak-1.0.0",
+    "homepage": "https://github.com/isaacs/node-graceful-fs#readme",
+    "files": [
+      "licenses/graceful-fs@4.2.12/LICENSE.md"
+    ]
+  },
+  {
+    "name": "has-bigints",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/has-bigints#readme",
+    "files": [
+      "licenses/has-bigints@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "has-property-descriptors",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/has-property-descriptors#readme",
+    "files": [
+      "licenses/has-property-descriptors@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "has-proto",
+    "versions": [
+      "1.2.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/has-proto#readme",
+    "files": [
+      "licenses/has-proto@1.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "has-symbols",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/has-symbols#readme",
+    "files": [
+      "licenses/has-symbols@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "has-tostringtag",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/has-tostringtag#readme",
+    "files": [
+      "licenses/has-tostringtag@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "hasown",
+    "versions": [
+      "2.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/hasOwn#readme",
+    "files": [
+      "licenses/hasown@2.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "html-element-attributes",
+    "versions": [
+      "1.3.1"
+    ],
+    "license": "MIT",
+    "author": "Titus Wormer",
+    "homepage": "https://github.com/wooorm/html-element-attributes#readme",
+    "files": [
+      "licenses/html-element-attributes@1.3.1/LICENSE"
+    ]
+  },
+  {
+    "name": "ieee754",
+    "versions": [
+      "1.2.1"
+    ],
+    "license": "BSD-3-Clause",
+    "author": "Feross Aboukhadijeh",
+    "homepage": "https://github.com/feross/ieee754#readme",
+    "files": [
+      "licenses/ieee754@1.2.1/LICENSE"
+    ]
+  },
+  {
+    "name": "immediate",
+    "versions": [
+      "3.0.6"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/calvinmetcalf/immediate#readme",
+    "files": [
+      "licenses/immediate@3.0.6/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "inflight",
+    "versions": [
+      "1.0.6"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/inflight",
+    "files": [
+      "licenses/inflight@1.0.6/LICENSE"
+    ]
+  },
+  {
+    "name": "inherits",
+    "versions": [
+      "2.0.4"
+    ],
+    "license": "ISC",
+    "homepage": "https://github.com/isaacs/inherits#readme",
+    "files": [
+      "licenses/inherits@2.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "internal-slot",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/internal-slot#readme",
+    "files": [
+      "licenses/internal-slot@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "is-array-buffer",
+    "versions": [
+      "3.0.5"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-array-buffer#readme",
+    "files": [
+      "licenses/is-array-buffer@3.0.5/LICENSE"
+    ]
+  },
+  {
+    "name": "is-async-function",
+    "versions": [
+      "2.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-async-function#readme",
+    "files": [
+      "licenses/is-async-function@2.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-bigint",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-bigint#readme",
+    "files": [
+      "licenses/is-bigint@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "is-boolean-object",
+    "versions": [
+      "1.2.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-boolean-object#readme",
+    "files": [
+      "licenses/is-boolean-object@1.2.2/LICENSE"
+    ]
+  },
+  {
+    "name": "is-callable",
+    "versions": [
+      "1.2.7"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-callable#readme",
+    "files": [
+      "licenses/is-callable@1.2.7/LICENSE"
+    ]
+  },
+  {
+    "name": "is-data-view",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-data-view#readme",
+    "files": [
+      "licenses/is-data-view@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "is-date-object",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-date-object#readme",
+    "files": [
+      "licenses/is-date-object@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "is-document.all",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-document.all#readme",
+    "files": [
+      "licenses/is-document.all@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "is-extendable",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jon Schlinkert",
+    "homepage": "https://github.com/jonschlinkert/is-extendable",
+    "files": [
+      "licenses/is-extendable@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-finalizationregistry",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-finalizationregistry#readme",
+    "files": [
+      "licenses/is-finalizationregistry@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-generator-function",
+    "versions": [
+      "1.1.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-generator-function#readme",
+    "files": [
+      "licenses/is-generator-function@1.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "is-map",
+    "versions": [
+      "2.0.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-map#readme",
+    "files": [
+      "licenses/is-map@2.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "is-negative-zero",
+    "versions": [
+      "2.0.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-negative-zero",
+    "files": [
+      "licenses/is-negative-zero@2.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "is-number-object",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-number-object#readme",
+    "files": [
+      "licenses/is-number-object@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-plain-object",
+    "versions": [
+      "2.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jon Schlinkert",
+    "homepage": "https://github.com/jonschlinkert/is-plain-object",
+    "files": [
+      "licenses/is-plain-object@2.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "is-regex",
+    "versions": [
+      "1.2.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-regex",
+    "files": [
+      "licenses/is-regex@1.2.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-set",
+    "versions": [
+      "2.0.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-set#readme",
+    "files": [
+      "licenses/is-set@2.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "is-shared-array-buffer",
+    "versions": [
+      "1.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-shared-array-buffer#readme",
+    "files": [
+      "licenses/is-shared-array-buffer@1.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "is-string",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-string#readme",
+    "files": [
+      "licenses/is-string@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-symbol",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-symbol#readme",
+    "files": [
+      "licenses/is-symbol@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-typed-array",
+    "versions": [
+      "1.1.15"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-typed-array#readme",
+    "files": [
+      "licenses/is-typed-array@1.1.15/LICENSE"
+    ]
+  },
+  {
+    "name": "is-weakmap",
+    "versions": [
+      "2.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-weakmap#readme",
+    "files": [
+      "licenses/is-weakmap@2.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "is-weakref",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-weakref#readme",
+    "files": [
+      "licenses/is-weakref@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "is-weakset",
+    "versions": [
+      "2.0.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/is-weakset#readme",
+    "files": [
+      "licenses/is-weakset@2.0.4/LICENSE"
+    ]
+  },
+  {
+    "name": "isarray",
+    "versions": [
+      "1.0.0",
+      "2.0.5"
+    ],
+    "license": "MIT",
+    "author": "Julian Gruber",
+    "homepage": "https://github.com/juliangruber/isarray",
+    "files": []
+  },
+  {
+    "name": "isobject",
+    "versions": [
+      "3.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jon Schlinkert",
+    "homepage": "https://github.com/jonschlinkert/isobject",
+    "files": [
+      "licenses/isobject@3.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "js-tokens",
+    "versions": [
+      "4.0.0"
+    ],
+    "license": "MIT",
+    "author": "Simon Lydell",
+    "homepage": "https://github.com/lydell/js-tokens#readme",
+    "files": [
+      "licenses/js-tokens@4.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "jsesc",
+    "versions": [
+      "3.1.0"
+    ],
+    "license": "MIT",
+    "author": "Mathias Bynens",
+    "homepage": "https://mths.be/jsesc",
+    "files": [
+      "licenses/jsesc@3.1.0/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "json5",
+    "versions": [
+      "2.2.3"
+    ],
+    "license": "MIT",
+    "author": "Aseem Kishore",
+    "homepage": "http://json5.org/",
+    "files": [
+      "licenses/json5@2.2.3/LICENSE.md"
+    ]
+  },
+  {
+    "name": "jszip",
+    "versions": [
+      "3.10.2"
+    ],
+    "license": "(MIT OR GPL-3.0-or-later)",
+    "author": "Stuart Knightley",
+    "homepage": "https://github.com/Stuk/jszip#readme",
+    "files": [
+      "licenses/jszip@3.10.2/LICENSE.markdown"
+    ]
+  },
+  {
+    "name": "lazystream",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jonas Pommerening",
+    "homepage": "https://github.com/jpommerening/node-lazystream",
+    "files": [
+      "licenses/lazystream@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "lie",
+    "versions": [
+      "3.3.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/calvinmetcalf/lie#readme",
+    "files": [
+      "licenses/lie@3.3.0/license.md"
+    ]
+  },
+  {
+    "name": "linkifyjs",
+    "versions": [
+      "4.4.0"
+    ],
+    "license": "MIT",
+    "author": "Nick Frasser",
+    "homepage": "https://linkify.js.org",
+    "files": [
+      "licenses/linkifyjs@4.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "listenercount",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "ISC",
+    "author": "jden",
+    "homepage": "https://github.com/jden/node-listenercount#readme",
+    "files": [
+      "licenses/listenercount@1.0.1/LICENSE.md"
+    ]
+  },
+  {
+    "name": "locate-path",
+    "versions": [
+      "6.0.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/locate-path#readme",
+    "files": [
+      "licenses/locate-path@6.0.0/license"
+    ]
+  },
+  {
+    "name": "lodash",
+    "versions": [
+      "4.17.21"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash@4.17.21/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.defaults",
+    "versions": [
+      "4.2.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.defaults@4.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.difference",
+    "versions": [
+      "4.5.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.difference@4.5.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.escaperegexp",
+    "versions": [
+      "4.1.2"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.escaperegexp@4.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.flatten",
+    "versions": [
+      "4.4.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.flatten@4.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.groupby",
+    "versions": [
+      "4.6.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.groupby@4.6.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isboolean",
+    "versions": [
+      "3.0.3"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isboolean@3.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isequal",
+    "versions": [
+      "4.5.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isequal@4.5.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isfunction",
+    "versions": [
+      "3.0.9"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isfunction@3.0.9/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isnil",
+    "versions": [
+      "4.0.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isnil@4.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isplainobject",
+    "versions": [
+      "4.0.6"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isplainobject@4.0.6/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.isundefined",
+    "versions": [
+      "3.0.1"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.isundefined@3.0.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "lodash.union",
+    "versions": [
+      "4.6.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.union@4.6.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lodash.uniq",
+    "versions": [
+      "4.5.0"
+    ],
+    "license": "MIT",
+    "author": "John-David Dalton",
+    "homepage": "https://lodash.com/",
+    "files": [
+      "licenses/lodash.uniq@4.5.0/LICENSE"
+    ]
+  },
+  {
+    "name": "loose-envify",
+    "versions": [
+      "1.4.0"
+    ],
+    "license": "MIT",
+    "author": "Andres Suarez",
+    "homepage": "https://github.com/zertosh/loose-envify",
+    "files": [
+      "licenses/loose-envify@1.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "versions": [
+      "5.1.1"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/node-lru-cache#readme",
+    "files": [
+      "licenses/lru-cache@5.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "lucide-react",
+    "versions": [
+      "0.468.0"
+    ],
+    "license": "ISC",
+    "author": "Eric Fennis",
+    "homepage": "https://lucide.dev",
+    "files": [
+      "licenses/lucide-react@0.468.0/LICENSE"
+    ]
+  },
+  {
+    "name": "marked",
+    "versions": [
+      "4.3.0"
+    ],
+    "license": "MIT",
+    "author": "Christopher Jeffrey",
+    "homepage": "https://marked.js.org",
+    "files": [
+      "licenses/marked@4.3.0/LICENSE.md"
+    ]
+  },
+  {
+    "name": "math-intrinsics",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/math-intrinsics#readme",
+    "files": [
+      "licenses/math-intrinsics@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "minimatch",
+    "versions": [
+      "3.1.5",
+      "5.1.9",
+      "9.0.9"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/minimatch#readme",
+    "files": [
+      "licenses/minimatch@3.1.5/LICENSE"
+    ]
+  },
+  {
+    "name": "minimist",
+    "versions": [
+      "1.2.8"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/minimistjs/minimist",
+    "files": [
+      "licenses/minimist@1.2.8/LICENSE"
+    ]
+  },
+  {
+    "name": "mkdirp",
+    "versions": [
+      "0.5.6"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/substack/node-mkdirp#readme",
+    "files": [
+      "licenses/mkdirp@0.5.6/LICENSE"
+    ]
+  },
+  {
+    "name": "ms",
+    "versions": [
+      "2.1.3"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/vercel/ms#readme",
+    "files": [
+      "licenses/ms@2.1.3/license.md"
+    ]
+  },
+  {
+    "name": "node-releases",
+    "versions": [
+      "2.0.65"
+    ],
+    "license": "MIT",
+    "author": "Sergey Rubanov",
+    "homepage": "https://github.com/chicoxyzzy/node-releases#readme",
+    "files": [
+      "licenses/node-releases@2.0.65/LICENSE"
+    ]
+  },
+  {
+    "name": "normalize-path",
+    "versions": [
+      "3.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jon Schlinkert",
+    "homepage": "https://github.com/jonschlinkert/normalize-path",
+    "files": [
+      "licenses/normalize-path@3.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "object-assign",
+    "versions": [
+      "4.1.1"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/object-assign#readme",
+    "files": [
+      "licenses/object-assign@4.1.1/license"
+    ]
+  },
+  {
+    "name": "object-inspect",
+    "versions": [
+      "1.14.0"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/inspect-js/object-inspect",
+    "files": [
+      "licenses/object-inspect@1.14.0/LICENSE"
+    ]
+  },
+  {
+    "name": "object-keys",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/object-keys#readme",
+    "files": [
+      "licenses/object-keys@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "object.assign",
+    "versions": [
+      "4.1.7"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/object.assign#readme",
+    "files": [
+      "licenses/object.assign@4.1.7/LICENSE"
+    ]
+  },
+  {
+    "name": "object.omit",
+    "versions": [
+      "3.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jon Schlinkert",
+    "homepage": "https://github.com/jonschlinkert/object.omit",
+    "files": [
+      "licenses/object.omit@3.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "once",
+    "versions": [
+      "1.4.0"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/once#readme",
+    "files": [
+      "licenses/once@1.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "orderedmap",
+    "versions": [
+      "2.1.1"
+    ],
+    "license": "MIT",
+    "author": "Marijn Haverbeke",
+    "homepage": "https://github.com/marijnh/orderedmap#readme",
+    "files": [
+      "licenses/orderedmap@2.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "own-keys",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/own-keys#readme",
+    "files": [
+      "licenses/own-keys@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "p-limit",
+    "versions": [
+      "3.1.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/p-limit#readme",
+    "files": [
+      "licenses/p-limit@3.1.0/license"
+    ]
+  },
+  {
+    "name": "p-locate",
+    "versions": [
+      "5.0.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/p-locate#readme",
+    "files": [
+      "licenses/p-locate@5.0.0/license"
+    ]
+  },
+  {
+    "name": "pako",
+    "versions": [
+      "1.0.11"
+    ],
+    "license": "(MIT AND Zlib)",
+    "homepage": "https://github.com/nodeca/pako",
+    "files": [
+      "licenses/pako@1.0.11/LICENSE"
+    ]
+  },
+  {
+    "name": "path-exists",
+    "versions": [
+      "4.0.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/path-exists#readme",
+    "files": [
+      "licenses/path-exists@4.0.0/license"
+    ]
+  },
+  {
+    "name": "path-is-absolute",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/path-is-absolute#readme",
+    "files": [
+      "licenses/path-is-absolute@1.0.1/license"
+    ]
+  },
+  {
+    "name": "picocolors",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "ISC",
+    "author": "Alexey Raspopov",
+    "homepage": "https://github.com/alexeyraspopov/picocolors#readme",
+    "files": [
+      "licenses/picocolors@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "possible-typed-array-names",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/possible-typed-array-names#readme",
+    "files": [
+      "licenses/possible-typed-array-names@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "process-nextick-args",
+    "versions": [
+      "2.0.1"
+    ],
+    "license": "MIT",
+    "author": "",
+    "homepage": "https://github.com/calvinmetcalf/process-nextick-args",
+    "files": [
+      "licenses/process-nextick-args@2.0.1/license.md"
+    ]
+  },
+  {
+    "name": "prop-types",
+    "versions": [
+      "15.8.1"
+    ],
+    "license": "MIT",
+    "homepage": "https://facebook.github.io/react/",
+    "files": [
+      "licenses/prop-types@15.8.1/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-changeset",
+    "versions": [
+      "2.4.6"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-changeset@2.4.6/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-commands",
+    "versions": [
+      "1.7.2"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-commands@1.7.2/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-dropcursor",
+    "versions": [
+      "1.8.4"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-dropcursor@1.8.4/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-gapcursor",
+    "versions": [
+      "1.4.1"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/prosemirror/prosemirror-gapcursor#readme",
+    "files": [
+      "licenses/prosemirror-gapcursor@1.4.1/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-history",
+    "versions": [
+      "1.5.2"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-history@1.5.2/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-inputrules",
+    "versions": [
+      "1.7.0"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-inputrules@1.7.0/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-keymap",
+    "versions": [
+      "1.2.3"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/prosemirror/prosemirror-keymap#readme",
+    "files": [
+      "licenses/prosemirror-keymap@1.2.3/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-model",
+    "versions": [
+      "1.25.13"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-model@1.25.13/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-schema-list",
+    "versions": [
+      "1.6.1"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-schema-list@1.6.1/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-state",
+    "versions": [
+      "1.4.4"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/prosemirror/prosemirror-state#readme",
+    "files": [
+      "licenses/prosemirror-state@1.4.4/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-tables",
+    "versions": [
+      "1.8.5"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/ProseMirror/prosemirror-tables#readme",
+    "files": [
+      "licenses/prosemirror-tables@1.8.5/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-transform",
+    "versions": [
+      "1.12.7"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-transform@1.12.7/LICENSE"
+    ]
+  },
+  {
+    "name": "prosemirror-view",
+    "versions": [
+      "1.44.0"
+    ],
+    "license": "MIT",
+    "files": [
+      "licenses/prosemirror-view@1.44.0/LICENSE"
+    ]
+  },
+  {
+    "name": "react",
+    "versions": [
+      "18.3.1"
+    ],
+    "license": "MIT",
+    "homepage": "https://reactjs.org/",
+    "files": [
+      "licenses/react@18.3.1/LICENSE"
+    ]
+  },
+  {
+    "name": "react-dom",
+    "versions": [
+      "18.3.1"
+    ],
+    "license": "MIT",
+    "homepage": "https://reactjs.org/",
+    "files": [
+      "licenses/react-dom@18.3.1/LICENSE"
+    ]
+  },
+  {
+    "name": "react-easy-swipe",
+    "versions": [
+      "0.0.21"
+    ],
+    "license": "MIT",
+    "author": "Leandro Augusto Lemos",
+    "homepage": "http://leandrowd.github.io/react-easy-swipe/",
+    "files": []
+  },
+  {
+    "name": "react-html-attributes",
+    "versions": [
+      "1.4.6"
+    ],
+    "license": "MIT",
+    "author": "Jacky Ho",
+    "homepage": "https://github.com/jackyho112/react-html-attributes#readme",
+    "files": [
+      "licenses/react-html-attributes@1.4.6/LICENSE"
+    ]
+  },
+  {
+    "name": "react-is",
+    "versions": [
+      "16.13.1"
+    ],
+    "license": "MIT",
+    "homepage": "https://reactjs.org/",
+    "files": [
+      "licenses/react-is@16.13.1/LICENSE"
+    ]
+  },
+  {
+    "name": "react-number-format",
+    "versions": [
+      "5.4.5"
+    ],
+    "license": "MIT",
+    "author": "Sudhanshu Yadav",
+    "homepage": "https://s-yadav.github.io/react-number-format/docs/intro",
+    "files": [
+      "licenses/react-number-format@5.4.5/LICENSE"
+    ]
+  },
+  {
+    "name": "react-responsive-carousel",
+    "versions": [
+      "3.2.23"
+    ],
+    "license": "MIT",
+    "author": "Leandro Augusto Lemos",
+    "homepage": "http://leandrowd.github.io/react-responsive-carousel/",
+    "files": [
+      "licenses/react-responsive-carousel@3.2.23/LICENSE.md"
+    ]
+  },
+  {
+    "name": "readable-stream",
+    "versions": [
+      "2.3.8",
+      "3.6.2"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/nodejs/readable-stream#readme",
+    "files": [
+      "licenses/readable-stream@2.3.8/LICENSE"
+    ]
+  },
+  {
+    "name": "readdir-glob",
+    "versions": [
+      "1.1.3"
+    ],
+    "license": "Apache-2.0",
+    "author": "Yann Armelin",
+    "homepage": "https://github.com/Yqnn/node-readdir-glob",
+    "files": [
+      "licenses/readdir-glob@1.1.3/LICENSE"
+    ]
+  },
+  {
+    "name": "reflect.getprototypeof",
+    "versions": [
+      "1.0.10"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/Reflect.getPrototypeOf",
+    "files": [
+      "licenses/reflect.getprototypeof@1.0.10/LICENSE"
+    ]
+  },
+  {
+    "name": "regexp.prototype.flags",
+    "versions": [
+      "1.5.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/RegExp.prototype.flags#readme",
+    "files": [
+      "licenses/regexp.prototype.flags@1.5.4/LICENSE"
+    ]
+  },
+  {
+    "name": "rimraf",
+    "versions": [
+      "2.7.1"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/rimraf#readme",
+    "files": [
+      "licenses/rimraf@2.7.1/LICENSE"
+    ]
+  },
+  {
+    "name": "rope-sequence",
+    "versions": [
+      "1.3.4"
+    ],
+    "license": "MIT",
+    "author": "Marijn Haverbeke",
+    "homepage": "https://github.com/marijnh/rope-sequence#readme",
+    "files": [
+      "licenses/rope-sequence@1.3.4/LICENSE"
+    ]
+  },
+  {
+    "name": "safe-array-concat",
+    "versions": [
+      "1.1.4"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/safe-array-concat#readme",
+    "files": [
+      "licenses/safe-array-concat@1.1.4/LICENSE"
+    ]
+  },
+  {
+    "name": "safe-buffer",
+    "versions": [
+      "5.1.2",
+      "5.2.1"
+    ],
+    "license": "MIT",
+    "author": "Feross Aboukhadijeh",
+    "homepage": "https://github.com/feross/safe-buffer",
+    "files": [
+      "licenses/safe-buffer@5.1.2/LICENSE"
+    ]
+  },
+  {
+    "name": "safe-push-apply",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/safe-push-apply#readme",
+    "files": [
+      "licenses/safe-push-apply@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "safe-regex-test",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/safe-regex-test#readme",
+    "files": [
+      "licenses/safe-regex-test@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "saxes",
+    "versions": [
+      "5.0.1"
+    ],
+    "license": "ISC",
+    "author": "Louis-Dominique Dubeau",
+    "homepage": "https://github.com/lddubeau/saxes#readme",
+    "files": []
+  },
+  {
+    "name": "scheduler",
+    "versions": [
+      "0.23.2"
+    ],
+    "license": "MIT",
+    "homepage": "https://reactjs.org/",
+    "files": [
+      "licenses/scheduler@0.23.2/LICENSE"
+    ]
+  },
+  {
+    "name": "semver",
+    "versions": [
+      "6.3.2"
+    ],
+    "license": "ISC",
+    "author": "GitHub Inc.",
+    "homepage": "https://github.com/npm/node-semver#readme",
+    "files": [
+      "licenses/semver@6.3.2/LICENSE"
+    ]
+  },
+  {
+    "name": "set-function-length",
+    "versions": [
+      "1.2.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/set-function-length#readme",
+    "files": [
+      "licenses/set-function-length@1.2.2/LICENSE"
+    ]
+  },
+  {
+    "name": "set-function-name",
+    "versions": [
+      "2.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/set-function-name#readme",
+    "files": [
+      "licenses/set-function-name@2.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "set-proto",
+    "versions": [
+      "1.0.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/set-proto#readme",
+    "files": [
+      "licenses/set-proto@1.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "setimmediate",
+    "versions": [
+      "1.0.5"
+    ],
+    "license": "MIT",
+    "author": "YuzuJS",
+    "homepage": "https://github.com/YuzuJS/setImmediate#readme",
+    "files": [
+      "licenses/setimmediate@1.0.5/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "side-channel",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/side-channel#readme",
+    "files": [
+      "licenses/side-channel@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "side-channel-list",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/side-channel-list#readme",
+    "files": [
+      "licenses/side-channel-list@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "side-channel-map",
+    "versions": [
+      "1.0.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/side-channel-map#readme",
+    "files": [
+      "licenses/side-channel-map@1.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "side-channel-weakmap",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/side-channel-weakmap#readme",
+    "files": [
+      "licenses/side-channel-weakmap@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "stop-iteration-iterator",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/stop-iteration-iterator#readme",
+    "files": [
+      "licenses/stop-iteration-iterator@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "string_decoder",
+    "versions": [
+      "1.1.1",
+      "1.3.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/nodejs/string_decoder",
+    "files": [
+      "licenses/string_decoder@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "string.prototype.trim",
+    "versions": [
+      "1.2.11"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/String.prototype.trim#readme",
+    "files": [
+      "licenses/string.prototype.trim@1.2.11/LICENSE"
+    ]
+  },
+  {
+    "name": "string.prototype.trimend",
+    "versions": [
+      "1.0.10"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/String.prototype.trimEnd#readme",
+    "files": [
+      "licenses/string.prototype.trimend@1.0.10/LICENSE"
+    ]
+  },
+  {
+    "name": "string.prototype.trimstart",
+    "versions": [
+      "1.0.8"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/String.prototype.trimStart#readme",
+    "files": [
+      "licenses/string.prototype.trimstart@1.0.8/LICENSE"
+    ]
+  },
+  {
+    "name": "tar-stream",
+    "versions": [
+      "2.2.0"
+    ],
+    "license": "MIT",
+    "author": "Mathias Buus",
+    "homepage": "https://github.com/mafintosh/tar-stream",
+    "files": [
+      "licenses/tar-stream@2.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "tmp",
+    "versions": [
+      "0.2.7"
+    ],
+    "license": "MIT",
+    "author": "KARASZI István",
+    "homepage": "http://github.com/raszi/node-tmp",
+    "files": [
+      "licenses/tmp@0.2.7/LICENSE"
+    ]
+  },
+  {
+    "name": "traverse",
+    "versions": [
+      "0.3.10"
+    ],
+    "license": "MIT",
+    "author": "James Halliday",
+    "homepage": "https://github.com/ljharb/js-traverse",
+    "files": [
+      "licenses/traverse@0.3.10/LICENSE"
+    ]
+  },
+  {
+    "name": "ts-invariant",
+    "versions": [
+      "0.10.3"
+    ],
+    "license": "MIT",
+    "author": "Ben Newman",
+    "homepage": "https://github.com/apollographql/invariant-packages",
+    "files": [
+      "licenses/ts-invariant@0.10.3/LICENSE"
+    ]
+  },
+  {
+    "name": "tslib",
+    "versions": [
+      "2.9.1"
+    ],
+    "license": "0BSD",
+    "author": "Microsoft Corp.",
+    "homepage": "https://www.typescriptlang.org/",
+    "files": [
+      "licenses/tslib@2.9.1/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "typed-array-buffer",
+    "versions": [
+      "1.0.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/typed-array-buffer#readme",
+    "files": [
+      "licenses/typed-array-buffer@1.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "typed-array-byte-length",
+    "versions": [
+      "1.0.3"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/typed-array-byte-length#readme",
+    "files": [
+      "licenses/typed-array-byte-length@1.0.3/LICENSE"
+    ]
+  },
+  {
+    "name": "typed-array-byte-offset",
+    "versions": [
+      "1.0.5"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/typed-array-byte-offset#readme",
+    "files": [
+      "licenses/typed-array-byte-offset@1.0.5/LICENSE"
+    ]
+  },
+  {
+    "name": "typed-array-length",
+    "versions": [
+      "1.0.8"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/typed-array-length#readme",
+    "files": [
+      "licenses/typed-array-length@1.0.8/LICENSE"
+    ]
+  },
+  {
+    "name": "typedarray.prototype.slice",
+    "versions": [
+      "1.0.6"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/es-shims/TypedArray.prototype.slice#readme",
+    "files": [
+      "licenses/typedarray.prototype.slice@1.0.6/LICENSE"
+    ]
+  },
+  {
+    "name": "unbox-primitive",
+    "versions": [
+      "1.1.0"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/ljharb/unbox-primitive#readme",
+    "files": [
+      "licenses/unbox-primitive@1.1.0/LICENSE"
+    ]
+  },
+  {
+    "name": "unzipper",
+    "versions": [
+      "0.10.14"
+    ],
+    "license": "MIT",
+    "author": "Evan Oxfeld",
+    "homepage": "https://github.com/ZJONSSON/node-unzipper#readme",
+    "files": [
+      "licenses/unzipper@0.10.14/LICENSE"
+    ]
+  },
+  {
+    "name": "update-browserslist-db",
+    "versions": [
+      "1.4.0"
+    ],
+    "license": "MIT",
+    "author": "Andrey Sitnik",
+    "homepage": "https://github.com/browserslist/update-db#readme",
+    "files": [
+      "licenses/update-browserslist-db@1.4.0/LICENSE"
+    ]
+  },
+  {
+    "name": "use-sync-external-store",
+    "versions": [
+      "1.7.0"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/react/react#readme",
+    "files": [
+      "licenses/use-sync-external-store@1.7.0/LICENSE"
+    ]
+  },
+  {
+    "name": "util-deprecate",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Nathan Rajlich",
+    "homepage": "https://github.com/TooTallNate/util-deprecate",
+    "files": [
+      "licenses/util-deprecate@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "uuid",
+    "versions": [
+      "8.3.2"
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/uuidjs/uuid#readme",
+    "files": [
+      "licenses/uuid@8.3.2/LICENSE.md"
+    ]
+  },
+  {
+    "name": "w3c-keyname",
+    "versions": [
+      "2.2.8"
+    ],
+    "license": "MIT",
+    "author": "Marijn Haverbeke",
+    "homepage": "https://github.com/marijnh/w3c-keyname#readme",
+    "files": [
+      "licenses/w3c-keyname@2.2.8/LICENSE"
+    ]
+  },
+  {
+    "name": "which-boxed-primitive",
+    "versions": [
+      "1.1.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/which-boxed-primitive#readme",
+    "files": [
+      "licenses/which-boxed-primitive@1.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "which-builtin-type",
+    "versions": [
+      "1.2.1"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/which-builtin-type#readme",
+    "files": [
+      "licenses/which-builtin-type@1.2.1/LICENSE"
+    ]
+  },
+  {
+    "name": "which-collection",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/which-collection#readme",
+    "files": [
+      "licenses/which-collection@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "which-typed-array",
+    "versions": [
+      "1.1.24"
+    ],
+    "license": "MIT",
+    "author": "Jordan Harband",
+    "homepage": "https://github.com/inspect-js/which-typed-array#readme",
+    "files": [
+      "licenses/which-typed-array@1.1.24/LICENSE"
+    ]
+  },
+  {
+    "name": "wrappy",
+    "versions": [
+      "1.0.2"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/npm/wrappy",
+    "files": [
+      "licenses/wrappy@1.0.2/LICENSE"
+    ]
+  },
+  {
+    "name": "xmlchars",
+    "versions": [
+      "2.2.0"
+    ],
+    "license": "MIT",
+    "author": "Louis-Dominique Dubeau",
+    "homepage": "https://github.com/lddubeau/xmlchars#readme",
+    "files": [
+      "licenses/xmlchars@2.2.0/LICENSE"
+    ]
+  },
+  {
+    "name": "yallist",
+    "versions": [
+      "3.1.1"
+    ],
+    "license": "ISC",
+    "author": "Isaac Z. Schlueter",
+    "homepage": "https://github.com/isaacs/yallist#readme",
+    "files": [
+      "licenses/yallist@3.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "yocto-queue",
+    "versions": [
+      "0.1.0"
+    ],
+    "license": "MIT",
+    "author": "Sindre Sorhus",
+    "homepage": "https://github.com/sindresorhus/yocto-queue#readme",
+    "files": [
+      "licenses/yocto-queue@0.1.0/license"
+    ]
+  },
+  {
+    "name": "zip-stream",
+    "versions": [
+      "4.1.1"
+    ],
+    "license": "MIT",
+    "author": "Chris Talkington",
+    "homepage": "https://github.com/archiverjs/node-zip-stream",
+    "files": [
+      "licenses/zip-stream@4.1.1/LICENSE"
+    ]
+  },
+  {
+    "name": "zrender",
+    "versions": [
+      "6.1.0"
+    ],
+    "license": "BSD-3-Clause",
+    "author": "",
+    "homepage": "https://github.com/ecomfe/zrender.git",
+    "files": [
+      "licenses/zrender@6.1.0/LICENSE"
+    ]
+  }
+]

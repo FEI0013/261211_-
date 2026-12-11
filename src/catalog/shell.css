@@ -1,0 +1,28 @@
+/* The host owns shell geometry; component pages keep their own scroll and drafts. */
+.app-shell{--shell-sidebar-width:202px;--shell-header-height:54px}
+.app-shell>.sidebar{width:var(--shell-sidebar-width);padding-top:0}
+.sidebar>.brand{height:var(--shell-header-height);flex:0 0 var(--shell-header-height);margin-inline:-12px;padding-inline:22px;border-bottom:1px solid var(--ui-nav-border)}
+.app-shell>.sidebar,.app-shell .topbar{background:var(--ui-nav)}
+.app-shell>.main-shell{margin-left:var(--shell-sidebar-width);padding-top:var(--shell-header-height)}
+.app-shell .topbar{position:fixed;inset:0 0 auto var(--shell-sidebar-width);height:var(--shell-header-height);z-index:80;border-bottom-color:var(--ui-nav-border);box-shadow:0 1px 12px color-mix(in srgb,var(--ui-shadow-color) 4%,transparent)}
+.sidebar-collapse-trigger{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:6px;flex-shrink:0}
+.sidebar .sidebar-collapse-trigger,.sidebar .sidebar-collapse-trigger:hover:enabled{background:transparent;border-color:var(--ui-primary);color:var(--ui-primary);box-shadow:none}
+.sidebar .sidebar-footer{display:flex;align-items:center;justify-content:flex-end;padding:12px 0 0;border-top:1px solid var(--ui-nav-border)}
+.catalog-page-title,.catalog-feature-heading{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .app-shell>.sidebar,.app-shell .topbar{background:color-mix(in srgb,var(--ui-nav) 82%,transparent);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+}
+@media(min-width:801px) and (max-width:1100px){.app-shell{--shell-sidebar-width:187px}}
+@media(min-width:801px){
+  .app-shell.is-sidebar-collapsed{--shell-sidebar-width:72px}
+  .app-shell.is-sidebar-collapsed>.sidebar{padding-inline:10px}
+  .is-sidebar-collapsed>.sidebar .brand{justify-content:center;padding-inline:0;margin-inline:-10px}
+  .is-sidebar-collapsed>.sidebar :is(.brand-wordmark,.nav-label){display:none}
+  .is-sidebar-collapsed>.sidebar .sidebar-footer{justify-content:center}
+  .is-sidebar-collapsed>.sidebar .catalog-sidebar-scroll{margin-top:10px;scrollbar-width:none}
+  .is-sidebar-collapsed>.sidebar .catalog-menu-content>.ui-navigation:last-child{margin-top:14px;border-top:1px solid var(--ui-nav-border);padding-top:12px}
+}
+@media(max-width:800px){
+  .app-shell{--shell-sidebar-width:0px;--shell-header-height:56px}
+  .sidebar-collapse-trigger{display:none}
+}

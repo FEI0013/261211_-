@@ -1,0 +1,11 @@
+{
+  "file": "src/assets/maps/china.json",
+  "repository": "https://github.com/apache/echarts",
+  "ref": "4.9.0",
+  "upstreamPath": "map/json/china.json",
+  "url": "https://github.com/apache/echarts/blob/4.9.0/map/json/china.json",
+  "license": "Apache-2.0",
+  "licenseFile": "licenses/echarts-map@4.9.0/LICENSE",
+  "sha256": "9010b1273df99c83d4611edcd8628e13f0458743c6d900b6fdf612de60b3d012",
+  "normalization": "UTF-8, local file hash"
+}

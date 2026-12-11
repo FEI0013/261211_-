@@ -1,0 +1,25 @@
+.ui-navigation{min-width:0;color:var(--ui-label);font-size:12px}
+.ui-nav-list{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;list-style:none;margin:0;padding:0;min-width:0}
+.ui-nav-list[data-columns="2"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 5px}
+.ui-nav-item{min-width:0}
+.ui-nav-branch{grid-column:1/-1}
+.ui-nav-row{display:flex;align-items:center;min-width:0;border-radius:6px}
+.ui-nav-row:hover{background:var(--ui-subtle)}
+.ui-nav-link{flex:1;min-width:0;display:flex;align-items:center;gap:9px;min-height:36px;padding:8px 10px;border:0;border-radius:6px;background:transparent;color:inherit;text-decoration:none;font:inherit;text-align:left;white-space:nowrap}
+.ui-nav-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ui-nav-icon{display:flex;align-items:center;flex-shrink:0}
+.ui-nav-badge{margin-left:auto;flex-shrink:0;padding:2px 5px;border-radius:4px;background:var(--ui-primary-soft);font-size:9px;line-height:1.3}
+.ui-nav-toggle{display:grid;place-items:center;flex-shrink:0;align-self:stretch;width:26px;border:0;border-radius:5px;background:transparent;color:inherit;cursor:pointer}
+.ui-nav-toggle:hover:enabled{background:var(--ui-primary-soft)}
+.ui-nav-children{padding:4px 0 5px 12px}
+.ui-nav-children[hidden]{display:none}
+.ui-nav-list[data-depth]:not([data-depth="1"])>.ui-nav-item>.ui-nav-row>.ui-nav-link{font-size:11px;min-height:30px;padding:6px}
+.ui-nav-item.is-active>.ui-nav-row{background:var(--ui-primary-soft);color:var(--ui-primary)}
+.ui-nav-item.is-disabled>.ui-nav-row{opacity:.45}
+.ui-nav-list[data-depth="4"] .ui-nav-link{font-size:10px!important}
+.ui-navigation.ui-navigation-compact .ui-nav-list{gap:6px}
+.ui-navigation.ui-navigation-compact .ui-nav-row{width:44px;margin-inline:auto}
+.ui-navigation.ui-navigation-compact .ui-nav-link{min-height:40px;padding:0;justify-content:center}
+.ui-navigation.ui-navigation-compact .ui-nav-badge{display:none}
+.ui-navigation.ui-navigation-compact .ui-nav-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ui-navigation-compact .ui-nav-initial{font-size:14px;font-weight:600}

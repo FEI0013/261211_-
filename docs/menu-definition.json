@@ -1,0 +1,1492 @@
+{
+  "maxDepth": 4,
+  "component": "NavigationMenu",
+  "type": "MenuItem",
+  "publicEntry": "src/components/index.ts",
+  "definition": "src/catalog/navigation.ts",
+  "guide": "docs/NAVIGATION.md",
+  "example": "/#/navigation",
+  "mountingExample": "/#/navigation/mounting",
+  "menus": [
+    {
+      "id": "forms",
+      "label": "表单",
+      "path": "/forms/basic",
+      "icon": "forms",
+      "columns": 2,
+      "children": [
+        {
+          "id": "forms-button",
+          "label": "按钮",
+          "path": "/forms/button"
+        },
+        {
+          "id": "forms-grid",
+          "label": "栅格",
+          "path": "/forms/grid"
+        },
+        {
+          "id": "forms-select",
+          "label": "下拉框",
+          "path": "/forms/select"
+        },
+        {
+          "id": "forms-timeline",
+          "label": "时间轴",
+          "path": "/forms/timeline"
+        },
+        {
+          "id": "forms-progress_bars",
+          "label": "进度条",
+          "path": "/forms/progress_bars"
+        },
+        {
+          "id": "forms-basic",
+          "label": "基本表单",
+          "path": "/forms/basic"
+        },
+        {
+          "id": "forms-cards",
+          "label": "卡片列表",
+          "path": "/forms/cards"
+        },
+        {
+          "id": "forms-jasny",
+          "label": "功能扩展",
+          "path": "/forms/jasny"
+        },
+        {
+          "id": "forms-sortable",
+          "label": "拖动排序",
+          "path": "/forms/sortable"
+        },
+        {
+          "id": "forms-invoice",
+          "label": "单据打印",
+          "path": "/forms/invoice"
+        },
+        {
+          "id": "forms-labels_tips",
+          "label": "标签与提示",
+          "path": "/forms/labels_tips"
+        },
+        {
+          "id": "forms-tabs_panels",
+          "label": "选项卡与面板",
+          "path": "/forms/tabs_panels"
+        },
+        {
+          "id": "forms-validate",
+          "label": "表单校验",
+          "path": "/forms/validate"
+        },
+        {
+          "id": "forms-wizard",
+          "label": "表单向导",
+          "path": "/forms/wizard"
+        },
+        {
+          "id": "forms-upload",
+          "label": "文件上传",
+          "path": "/forms/upload"
+        },
+        {
+          "id": "forms-datetime",
+          "label": "日期和时间",
+          "path": "/forms/datetime"
+        },
+        {
+          "id": "forms-summernote",
+          "label": "富文本编辑器",
+          "path": "/forms/summernote"
+        },
+        {
+          "id": "forms-duallistbox",
+          "label": "左右互选",
+          "path": "/forms/duallistbox"
+        },
+        {
+          "id": "forms-autocomplete",
+          "label": "搜索自动补全",
+          "path": "/forms/autocomplete"
+        },
+        {
+          "id": "forms-cxselect",
+          "label": "多级联动下拉",
+          "path": "/forms/cxselect"
+        },
+        {
+          "id": "forms-localrefresh",
+          "label": "局部刷新",
+          "path": "/forms/localrefresh"
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "label": "表格",
+      "path": "/tables/search",
+      "icon": "tables",
+      "columns": 2,
+      "children": [
+        {
+          "id": "tables-search",
+          "label": "查询条件",
+          "path": "/tables/search"
+        },
+        {
+          "id": "tables-footer",
+          "label": "数据汇总",
+          "path": "/tables/footer"
+        },
+        {
+          "id": "tables-groupHeader",
+          "label": "组合表头",
+          "path": "/tables/groupHeader"
+        },
+        {
+          "id": "tables-export",
+          "label": "表格导出",
+          "path": "/tables/export"
+        },
+        {
+          "id": "tables-textSearch",
+          "label": "全文索引",
+          "path": "/tables/textSearch"
+        },
+        {
+          "id": "tables-exportSelected",
+          "label": "导出选择列",
+          "path": "/tables/exportSelected"
+        },
+        {
+          "id": "tables-remember",
+          "label": "翻页记住选择",
+          "path": "/tables/remember"
+        },
+        {
+          "id": "tables-cookie",
+          "label": "表格保存状态",
+          "path": "/tables/cookie"
+        },
+        {
+          "id": "tables-pageGo",
+          "label": "跳转指定页",
+          "path": "/tables/pageGo"
+        },
+        {
+          "id": "tables-params",
+          "label": "自定义查询参数",
+          "path": "/tables/params"
+        },
+        {
+          "id": "tables-multi",
+          "label": "多个表格",
+          "path": "/tables/multi"
+        },
+        {
+          "id": "tables-button",
+          "label": "按钮加载表格",
+          "path": "/tables/button"
+        },
+        {
+          "id": "tables-data",
+          "label": "直接加载数据",
+          "path": "/tables/data"
+        },
+        {
+          "id": "tables-fixedColumns",
+          "label": "冻结列",
+          "path": "/tables/fixedColumns"
+        },
+        {
+          "id": "tables-event",
+          "label": "自定义事件",
+          "path": "/tables/event"
+        },
+        {
+          "id": "tables-headerStyle",
+          "label": "表头格式化",
+          "path": "/tables/headerStyle"
+        },
+        {
+          "id": "tables-detail",
+          "label": "细节视图",
+          "path": "/tables/detail"
+        },
+        {
+          "id": "tables-child",
+          "label": "父子视图",
+          "path": "/tables/child"
+        },
+        {
+          "id": "tables-image",
+          "label": "图片预览",
+          "path": "/tables/image"
+        },
+        {
+          "id": "tables-curd",
+          "label": "动态增删改查",
+          "path": "/tables/curd"
+        },
+        {
+          "id": "tables-reorderRows",
+          "label": "行拖拽",
+          "path": "/tables/reorderRows"
+        },
+        {
+          "id": "tables-reorderColumns",
+          "label": "列拖拽",
+          "path": "/tables/reorderColumns"
+        },
+        {
+          "id": "tables-resizable",
+          "label": "列宽拖动",
+          "path": "/tables/resizable"
+        },
+        {
+          "id": "tables-editable",
+          "label": "行内编辑",
+          "path": "/tables/editable"
+        },
+        {
+          "id": "tables-subdata",
+          "label": "主子表提交",
+          "path": "/tables/subdata"
+        },
+        {
+          "id": "tables-refresh",
+          "label": "自动刷新",
+          "path": "/tables/refresh"
+        },
+        {
+          "id": "tables-print",
+          "label": "表格打印",
+          "path": "/tables/print"
+        },
+        {
+          "id": "tables-dynamicColumns",
+          "label": "动态列",
+          "path": "/tables/dynamicColumns"
+        },
+        {
+          "id": "tables-virtualScroll",
+          "label": "虚拟滚动",
+          "path": "/tables/virtualScroll"
+        },
+        {
+          "id": "tables-customView",
+          "label": "自定义视图分页",
+          "path": "/tables/customView"
+        },
+        {
+          "id": "tables-asynTree",
+          "label": "异步表格树",
+          "path": "/tables/asynTree"
+        },
+        {
+          "id": "tables-other",
+          "label": "其他操作",
+          "path": "/tables/other"
+        }
+      ]
+    },
+    {
+      "id": "dialogs",
+      "label": "弹窗",
+      "path": "/dialogs/dialog",
+      "icon": "dialogs",
+      "columns": 2,
+      "children": [
+        {
+          "id": "dialogs-dialog",
+          "label": "模态窗口",
+          "path": "/dialogs/dialog"
+        },
+        {
+          "id": "dialogs-layer",
+          "label": "弹层组件",
+          "path": "/dialogs/layer"
+        },
+        {
+          "id": "dialogs-table",
+          "label": "弹层表格",
+          "path": "/dialogs/table"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "操作",
+      "path": "/operations/table",
+      "icon": "operations",
+      "columns": 2,
+      "children": [
+        {
+          "id": "operations-table",
+          "label": "表格操作",
+          "path": "/operations/table"
+        },
+        {
+          "id": "operations-other",
+          "label": "其他操作",
+          "path": "/operations/other"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "label": "报表",
+      "path": "/reports/echarts",
+      "icon": "reports",
+      "columns": 2,
+      "children": [
+        {
+          "id": "reports-echarts",
+          "label": "ECharts 图表",
+          "path": "/reports/echarts"
+        },
+        {
+          "id": "reports-peity",
+          "label": "Peity 迷你图",
+          "path": "/reports/peity"
+        },
+        {
+          "id": "reports-sparkline",
+          "label": "Sparkline 趋势图",
+          "path": "/reports/sparkline"
+        },
+        {
+          "id": "reports-metrics",
+          "label": "图表组合",
+          "path": "/reports/metrics"
+        }
+      ]
+    },
+    {
+      "id": "icons",
+      "label": "图标",
+      "path": "/icons/fontawesome",
+      "icon": "icons",
+      "columns": 2,
+      "children": [
+        {
+          "id": "icons-fontawesome",
+          "label": "Font Awesome",
+          "path": "/icons/fontawesome"
+        },
+        {
+          "id": "icons-glyphicons",
+          "label": "Glyphicons",
+          "path": "/icons/glyphicons"
+        }
+      ]
+    },
+    {
+      "id": "four-level",
+      "label": "四层菜单",
+      "path": "/navigation",
+      "icon": "menu",
+      "columns": 2,
+      "children": [
+        {
+          "id": "module-mounting-example",
+          "label": "模块挂载",
+          "path": "/navigation/mounting"
+        },
+        {
+          "id": "business-management",
+          "label": "业务管理",
+          "columns": 2,
+          "children": [
+            {
+              "id": "purchase-management",
+              "label": "采购管理",
+              "columns": 2,
+              "children": [
+                {
+                  "id": "purchase-orders",
+                  "label": "采购订单",
+                  "path": "/navigation/orders"
+                },
+                {
+                  "id": "purchase-suppliers",
+                  "label": "供应商",
+                  "path": "/navigation/suppliers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "system-management",
+          "label": "系统管理",
+          "columns": 2,
+          "children": [
+            {
+              "id": "organization-management",
+              "label": "组织管理",
+              "columns": 2,
+              "children": [
+                {
+                  "id": "organization-users",
+                  "label": "用户管理",
+                  "path": "/navigation/users"
+                },
+                {
+                  "id": "organization-roles",
+                  "label": "角色管理",
+                  "path": "/navigation/roles"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "businessMenus": [
+    {
+      "id": "module-procurement",
+      "label": "采购工作台",
+      "path": "/modules/procurement",
+      "icon": "tables",
+      "columns": 2
+    },
+    {
+      "id": "module-contacts",
+      "label": "客户档案",
+      "path": "/modules/contacts",
+      "icon": "record",
+      "columns": 2
+    },
+    {
+      "icon": "record",
+      "columns": 2,
+      "id": "business-center",
+      "label": "业务中心",
+      "children": [
+        {
+          "columns": 2,
+          "id": "supply-chain",
+          "label": "供应链",
+          "children": [
+            {
+              "columns": 2,
+              "id": "purchasing",
+              "label": "采购管理",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-guide",
+      "label": "主题规范",
+      "path": "/theme",
+      "icon": "fa:paint-brush"
+    },
+    {
+      "id": "docs",
+      "label": "调用规范",
+      "path": "/docs",
+      "icon": "docs"
+    }
+  ],
+  "roots": {
+    "components": "component-root",
+    "business": "business-root"
+  },
+  "moduleSchema": "docs/module.schema.json",
+  "groups": [
+    {
+      "id": "business-center",
+      "label": "业务中心",
+      "parentId": "business-root",
+      "icon": "record",
+      "columns": 2,
+      "order": 10
+    },
+    {
+      "id": "supply-chain",
+      "label": "供应链",
+      "parentId": "business-center",
+      "columns": 2
+    },
+    {
+      "id": "purchasing",
+      "label": "采购管理",
+      "parentId": "supply-chain",
+      "columns": 2
+    }
+  ],
+  "modules": [
+    {
+      "id": "procurement",
+      "title": "采购工作台"
+    },
+    {
+      "id": "contacts",
+      "title": "客户档案"
+    }
+  ],
+  "locations": [
+    {
+      "id": "forms",
+      "label": "表单",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "表单"
+      ]
+    },
+    {
+      "id": "forms-button",
+      "label": "按钮",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "按钮"
+      ]
+    },
+    {
+      "id": "forms-grid",
+      "label": "栅格",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "栅格"
+      ]
+    },
+    {
+      "id": "forms-select",
+      "label": "下拉框",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "下拉框"
+      ]
+    },
+    {
+      "id": "forms-timeline",
+      "label": "时间轴",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "时间轴"
+      ]
+    },
+    {
+      "id": "forms-progress_bars",
+      "label": "进度条",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "进度条"
+      ]
+    },
+    {
+      "id": "forms-basic",
+      "label": "基本表单",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "基本表单"
+      ]
+    },
+    {
+      "id": "forms-cards",
+      "label": "卡片列表",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "卡片列表"
+      ]
+    },
+    {
+      "id": "forms-jasny",
+      "label": "功能扩展",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "功能扩展"
+      ]
+    },
+    {
+      "id": "forms-sortable",
+      "label": "拖动排序",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "拖动排序"
+      ]
+    },
+    {
+      "id": "forms-invoice",
+      "label": "单据打印",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "单据打印"
+      ]
+    },
+    {
+      "id": "forms-labels_tips",
+      "label": "标签与提示",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "标签与提示"
+      ]
+    },
+    {
+      "id": "forms-tabs_panels",
+      "label": "选项卡与面板",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "选项卡与面板"
+      ]
+    },
+    {
+      "id": "forms-validate",
+      "label": "表单校验",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "表单校验"
+      ]
+    },
+    {
+      "id": "forms-wizard",
+      "label": "表单向导",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "表单向导"
+      ]
+    },
+    {
+      "id": "forms-upload",
+      "label": "文件上传",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "文件上传"
+      ]
+    },
+    {
+      "id": "forms-datetime",
+      "label": "日期和时间",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "日期和时间"
+      ]
+    },
+    {
+      "id": "forms-summernote",
+      "label": "富文本编辑器",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "富文本编辑器"
+      ]
+    },
+    {
+      "id": "forms-duallistbox",
+      "label": "左右互选",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "左右互选"
+      ]
+    },
+    {
+      "id": "forms-autocomplete",
+      "label": "搜索自动补全",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "搜索自动补全"
+      ]
+    },
+    {
+      "id": "forms-cxselect",
+      "label": "多级联动下拉",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "多级联动下拉"
+      ]
+    },
+    {
+      "id": "forms-localrefresh",
+      "label": "局部刷新",
+      "parentId": "forms",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表单",
+        "局部刷新"
+      ]
+    },
+    {
+      "id": "tables",
+      "label": "表格",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "表格"
+      ]
+    },
+    {
+      "id": "tables-search",
+      "label": "查询条件",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "查询条件"
+      ]
+    },
+    {
+      "id": "tables-footer",
+      "label": "数据汇总",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "数据汇总"
+      ]
+    },
+    {
+      "id": "tables-groupHeader",
+      "label": "组合表头",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "组合表头"
+      ]
+    },
+    {
+      "id": "tables-export",
+      "label": "表格导出",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "表格导出"
+      ]
+    },
+    {
+      "id": "tables-textSearch",
+      "label": "全文索引",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "全文索引"
+      ]
+    },
+    {
+      "id": "tables-exportSelected",
+      "label": "导出选择列",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "导出选择列"
+      ]
+    },
+    {
+      "id": "tables-remember",
+      "label": "翻页记住选择",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "翻页记住选择"
+      ]
+    },
+    {
+      "id": "tables-cookie",
+      "label": "表格保存状态",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "表格保存状态"
+      ]
+    },
+    {
+      "id": "tables-pageGo",
+      "label": "跳转指定页",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "跳转指定页"
+      ]
+    },
+    {
+      "id": "tables-params",
+      "label": "自定义查询参数",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "自定义查询参数"
+      ]
+    },
+    {
+      "id": "tables-multi",
+      "label": "多个表格",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "多个表格"
+      ]
+    },
+    {
+      "id": "tables-button",
+      "label": "按钮加载表格",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "按钮加载表格"
+      ]
+    },
+    {
+      "id": "tables-data",
+      "label": "直接加载数据",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "直接加载数据"
+      ]
+    },
+    {
+      "id": "tables-fixedColumns",
+      "label": "冻结列",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "冻结列"
+      ]
+    },
+    {
+      "id": "tables-event",
+      "label": "自定义事件",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "自定义事件"
+      ]
+    },
+    {
+      "id": "tables-headerStyle",
+      "label": "表头格式化",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "表头格式化"
+      ]
+    },
+    {
+      "id": "tables-detail",
+      "label": "细节视图",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "细节视图"
+      ]
+    },
+    {
+      "id": "tables-child",
+      "label": "父子视图",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "父子视图"
+      ]
+    },
+    {
+      "id": "tables-image",
+      "label": "图片预览",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "图片预览"
+      ]
+    },
+    {
+      "id": "tables-curd",
+      "label": "动态增删改查",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "动态增删改查"
+      ]
+    },
+    {
+      "id": "tables-reorderRows",
+      "label": "行拖拽",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "行拖拽"
+      ]
+    },
+    {
+      "id": "tables-reorderColumns",
+      "label": "列拖拽",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "列拖拽"
+      ]
+    },
+    {
+      "id": "tables-resizable",
+      "label": "列宽拖动",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "列宽拖动"
+      ]
+    },
+    {
+      "id": "tables-editable",
+      "label": "行内编辑",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "行内编辑"
+      ]
+    },
+    {
+      "id": "tables-subdata",
+      "label": "主子表提交",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "主子表提交"
+      ]
+    },
+    {
+      "id": "tables-refresh",
+      "label": "自动刷新",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "自动刷新"
+      ]
+    },
+    {
+      "id": "tables-print",
+      "label": "表格打印",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "表格打印"
+      ]
+    },
+    {
+      "id": "tables-dynamicColumns",
+      "label": "动态列",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "动态列"
+      ]
+    },
+    {
+      "id": "tables-virtualScroll",
+      "label": "虚拟滚动",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "虚拟滚动"
+      ]
+    },
+    {
+      "id": "tables-customView",
+      "label": "自定义视图分页",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "自定义视图分页"
+      ]
+    },
+    {
+      "id": "tables-asynTree",
+      "label": "异步表格树",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "异步表格树"
+      ]
+    },
+    {
+      "id": "tables-other",
+      "label": "其他操作",
+      "parentId": "tables",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "表格",
+        "其他操作"
+      ]
+    },
+    {
+      "id": "dialogs",
+      "label": "弹窗",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "弹窗"
+      ]
+    },
+    {
+      "id": "dialogs-dialog",
+      "label": "模态窗口",
+      "parentId": "dialogs",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "弹窗",
+        "模态窗口"
+      ]
+    },
+    {
+      "id": "dialogs-layer",
+      "label": "弹层组件",
+      "parentId": "dialogs",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "弹窗",
+        "弹层组件"
+      ]
+    },
+    {
+      "id": "dialogs-table",
+      "label": "弹层表格",
+      "parentId": "dialogs",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "弹窗",
+        "弹层表格"
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "操作",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "操作"
+      ]
+    },
+    {
+      "id": "operations-table",
+      "label": "表格操作",
+      "parentId": "operations",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "操作",
+        "表格操作"
+      ]
+    },
+    {
+      "id": "operations-other",
+      "label": "其他操作",
+      "parentId": "operations",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "操作",
+        "其他操作"
+      ]
+    },
+    {
+      "id": "reports",
+      "label": "报表",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "报表"
+      ]
+    },
+    {
+      "id": "reports-echarts",
+      "label": "ECharts 图表",
+      "parentId": "reports",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "报表",
+        "ECharts 图表"
+      ]
+    },
+    {
+      "id": "reports-peity",
+      "label": "Peity 迷你图",
+      "parentId": "reports",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "报表",
+        "Peity 迷你图"
+      ]
+    },
+    {
+      "id": "reports-sparkline",
+      "label": "Sparkline 趋势图",
+      "parentId": "reports",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "报表",
+        "Sparkline 趋势图"
+      ]
+    },
+    {
+      "id": "reports-metrics",
+      "label": "图表组合",
+      "parentId": "reports",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "报表",
+        "图表组合"
+      ]
+    },
+    {
+      "id": "icons",
+      "label": "图标",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "图标"
+      ]
+    },
+    {
+      "id": "icons-fontawesome",
+      "label": "Font Awesome",
+      "parentId": "icons",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "图标",
+        "Font Awesome"
+      ]
+    },
+    {
+      "id": "icons-glyphicons",
+      "label": "Glyphicons",
+      "parentId": "icons",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "图标",
+        "Glyphicons"
+      ]
+    },
+    {
+      "id": "four-level",
+      "label": "四层菜单",
+      "parentId": "component-root",
+      "depth": 1,
+      "section": "components",
+      "trail": [
+        "四层菜单"
+      ]
+    },
+    {
+      "id": "module-mounting-example",
+      "label": "模块挂载",
+      "parentId": "four-level",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "模块挂载"
+      ]
+    },
+    {
+      "id": "business-management",
+      "label": "业务管理",
+      "parentId": "four-level",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "业务管理"
+      ]
+    },
+    {
+      "id": "purchase-management",
+      "label": "采购管理",
+      "parentId": "business-management",
+      "depth": 3,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "业务管理",
+        "采购管理"
+      ]
+    },
+    {
+      "id": "purchase-orders",
+      "label": "采购订单",
+      "parentId": "purchase-management",
+      "depth": 4,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "业务管理",
+        "采购管理",
+        "采购订单"
+      ]
+    },
+    {
+      "id": "purchase-suppliers",
+      "label": "供应商",
+      "parentId": "purchase-management",
+      "depth": 4,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "业务管理",
+        "采购管理",
+        "供应商"
+      ]
+    },
+    {
+      "id": "system-management",
+      "label": "系统管理",
+      "parentId": "four-level",
+      "depth": 2,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "系统管理"
+      ]
+    },
+    {
+      "id": "organization-management",
+      "label": "组织管理",
+      "parentId": "system-management",
+      "depth": 3,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "系统管理",
+        "组织管理"
+      ]
+    },
+    {
+      "id": "organization-users",
+      "label": "用户管理",
+      "parentId": "organization-management",
+      "depth": 4,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "系统管理",
+        "组织管理",
+        "用户管理"
+      ]
+    },
+    {
+      "id": "organization-roles",
+      "label": "角色管理",
+      "parentId": "organization-management",
+      "depth": 4,
+      "section": "components",
+      "trail": [
+        "四层菜单",
+        "系统管理",
+        "组织管理",
+        "角色管理"
+      ]
+    },
+    {
+      "id": "business-center",
+      "label": "业务中心",
+      "parentId": "business-root",
+      "depth": 1,
+      "section": "business",
+      "trail": [
+        "业务中心"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "label": "供应链",
+      "parentId": "business-center",
+      "depth": 2,
+      "section": "business",
+      "trail": [
+        "业务中心",
+        "供应链"
+      ]
+    },
+    {
+      "id": "purchasing",
+      "label": "采购管理",
+      "parentId": "supply-chain",
+      "depth": 3,
+      "section": "business",
+      "trail": [
+        "业务中心",
+        "供应链",
+        "采购管理"
+      ]
+    },
+    {
+      "id": "module-procurement",
+      "label": "采购工作台",
+      "parentId": "business-root",
+      "depth": 1,
+      "section": "business",
+      "trail": [
+        "采购工作台"
+      ]
+    },
+    {
+      "id": "module-contacts",
+      "label": "客户档案",
+      "parentId": "business-root",
+      "depth": 1,
+      "section": "business",
+      "trail": [
+        "客户档案"
+      ]
+    },
+    {
+      "id": "theme-guide",
+      "label": "主题规范",
+      "parentId": "business-root",
+      "depth": 1,
+      "section": "business",
+      "trail": [
+        "主题规范"
+      ]
+    },
+    {
+      "id": "docs",
+      "label": "调用规范",
+      "parentId": "business-root",
+      "depth": 1,
+      "section": "business",
+      "trail": [
+        "调用规范"
+      ]
+    }
+  ]
+}

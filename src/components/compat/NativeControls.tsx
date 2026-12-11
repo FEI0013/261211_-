@@ -1,0 +1,10 @@
+import {forwardRef,type ComponentPropsWithoutRef} from 'react';
+import {Button} from '../primitives';
+// Controlled slots: ownership, native validation, refs, values and callbacks remain with the caller.
+export const NativeInput=Object.assign(forwardRef<HTMLInputElement,ComponentPropsWithoutRef<'input'>>(({className='',...props},ref)=><input {...props} ref={ref} className={'ui-native-control '+className} data-component-engine="Input"/>),{prototypeTag:'input'});
+export const NativeSelect=Object.assign(forwardRef<HTMLSelectElement,ComponentPropsWithoutRef<'select'>>(({className='',...props},ref)=><select {...props} ref={ref} className={'ui-native-control '+className} data-component-engine="Select"/>),{prototypeTag:'select'});
+export const NativeTextarea=Object.assign(forwardRef<HTMLTextAreaElement,ComponentPropsWithoutRef<'textarea'>>(({className='',...props},ref)=><textarea {...props} ref={ref} className={'ui-native-control '+className} data-component-engine="Textarea"/>),{prototypeTag:'textarea'});
+export const NativeForm=Object.assign(forwardRef<HTMLFormElement,ComponentPropsWithoutRef<'form'>>(({className='',...props},ref)=><form {...props} ref={ref} className={'ui-form '+className.replace(/\bsc-editor\b/g,'')} data-component-engine="Form"/>),{prototypeTag:'form'});
+export const NativeTable=Object.assign(forwardRef<HTMLTableElement,ComponentPropsWithoutRef<'table'>>(({className='',...props},ref)=><table {...props} ref={ref} className={'ui-simple-table ui-record-table '+className} data-component-engine="RecordTable"/>),{prototypeTag:'table'});
+// Explicit submit preserves native <button> defaults for existing form handlers.
+export const NativeButton=Object.assign(forwardRef<HTMLButtonElement,ComponentPropsWithoutRef<'button'>>(({className='',type='submit',...props},ref)=><Button {...props} type={type} className={className.replace(/\b(?:sc-primary|sc-secondary|sc-link|department-primary|department-secondary|department-text-button|sc-table-control)\b/g,'')} variant={/primary/.test(className)?'primary':/link|text-button/.test(className)?'ghost':'secondary'} ref={ref as never}/>),{prototypeTag:'button'});

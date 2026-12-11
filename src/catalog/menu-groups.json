@@ -1,0 +1,5 @@
+[
+  { "id": "business-center", "label": "业务中心", "parentId": "business-root", "icon": "record", "columns": 2, "order": 10 },
+  { "id": "supply-chain", "label": "供应链", "parentId": "business-center", "columns": 2 },
+  { "id": "purchasing", "label": "采购管理", "parentId": "supply-chain", "columns": 2 }
+]

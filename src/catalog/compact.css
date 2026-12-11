@@ -1,0 +1,39 @@
+/* Compact catalog chrome, using the existing theme. */
+.app-shell main{padding:20px 24px 16px}
+.topbar{padding-inline:24px}
+.page-header{margin-bottom:14px!important;min-width:0}
+.page-header h1{font-size:20px!important;white-space:nowrap;min-width:0;gap:10px}
+.page-header .demo-tag{display:none}
+.breadcrumb{white-space:nowrap;min-width:0;overflow:hidden}
+.breadcrumb strong{overflow:hidden;text-overflow:ellipsis}
+.catalog-layout{grid-template-columns:132px minmax(0,1fr);gap:14px}
+.catalog-feature-nav{gap:2px;padding:5px}
+.catalog-feature-nav a{padding:7px 8px;line-height:18px}
+.catalog-feature-heading{gap:10px;margin-bottom:12px;min-height:28px;white-space:nowrap;overflow:hidden}
+.catalog-feature-heading>div{display:flex;align-items:center;gap:12px;min-width:0;flex:1;overflow:hidden}
+.catalog-feature-heading h2{font-size:15px;flex-shrink:0;white-space:nowrap}
+.catalog-feature-heading p{min-width:0;margin:0;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.catalog-feature-heading>.ui-badge{display:none}
+.catalog-demo-actions{min-height:30px;gap:6px}
+.catalog-demo-actions>.ui-muted{font-size:10px}
+.catalog-source{margin-top:12px}
+.catalog-source>summary{padding:10px 12px;gap:10px}
+.catalog-source>summary>span{min-width:0}
+.catalog-source pre,.catalog-result pre{margin:10px 0}
+.catalog-feature-select{margin-bottom:12px;white-space:nowrap}
+.catalog-feature-select select{padding:6px 8px}
+.page-footer{flex-wrap:nowrap!important;white-space:nowrap;overflow-x:auto;scrollbar-width:thin;gap:16px;margin-top:14px!important}
+.page-footer>*{flex-shrink:0}
+@media(max-width:1000px){.catalog-layout{display:block}}
+@media(max-width:800px){
+  .topbar{gap:12px;padding-inline:16px}
+  .catalog-mobile-nav{flex-shrink:0;max-width:130px}
+  .app-shell main{padding:16px}
+}
+@media(max-width:480px){
+  .app-shell main{padding:14px 12px}
+  .topbar{padding-inline:12px;gap:8px}
+  .page-header h1{font-size:18px!important}
+  .catalog-feature-heading>div{gap:10px}
+  .catalog-feature-heading h2{font-size:14px}
+}

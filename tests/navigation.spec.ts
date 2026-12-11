@@ -1,0 +1,53 @@
+import { test, expect } from '@playwright/test';
+test('table examples live under the table parent in two columns and leave the content full width', async ({ page }) => {
+  await page.goto('/#/tables/search');
+  const sidebar = page.locator('.sidebar'), parent = sidebar.locator('.ui-nav-list[data-depth="1"] > .ui-nav-item').filter({ has: page.getByRole('link', { name: '表格', exact: true }) });
+  const children = parent.locator('.ui-nav-children').first();
+  await expect(children.getByRole('link')).toHaveCount(32);
+  const boxes = await children.getByRole('link').evaluateAll(nodes => nodes.slice(0, 3).map(node => { const box = node.getBoundingClientRect(); return { x: box.x, y: box.y }; }));
+  expect(boxes[0].y).toBeCloseTo(boxes[1].y, 0); expect(boxes[1].x).toBeGreaterThan(boxes[0].x); expect(boxes[2].y).toBeGreaterThan(boxes[0].y);
+  await expect(page.locator('main .catalog-feature-nav')).toHaveCount(0);
+  await children.getByRole('link', { name: '动态列', exact: true }).click();
+  await expect(page.locator('.catalog-feature-heading h2')).toHaveText('动态列');
+  await expect(children.getByRole('link', { name: '动态列', exact: true })).toHaveAttribute('aria-current', 'page');
+  await page.getByRole('button', { name: '收起表格菜单', exact: true }).click();
+  await expect(children).toBeHidden();
+  await page.getByRole('button', { name: '展开表格菜单', exact: true }).press('ArrowRight');
+  await expect(children).toBeVisible();
+});
+test('four nested levels navigate, highlight their ancestors and reopen on direct load', async ({ page }) => {
+  await page.goto('/#/navigation/orders');
+  const nav = page.locator('.sidebar').getByRole('navigation', { name: '组件分类' });
+  const leaf = nav.getByRole('link', { name: '采购订单', exact: true });
+  await expect(leaf).toBeVisible(); await expect(leaf).toHaveAttribute('aria-current', 'page');
+  await expect(nav.locator('.ui-nav-item.is-active')).toHaveCount(4);
+  await nav.getByRole('link', { name: '供应商', exact: true }).click();
+  await expect(page.locator('.navigation-trail')).toContainText('四层菜单 / 业务管理 / 采购管理 / 供应商');
+  await page.reload(); await expect(nav.getByRole('link', { name: '供应商', exact: true })).toHaveAttribute('aria-current', 'page');
+  await nav.getByRole('button', { name: '收起采购管理菜单', exact: true }).press('ArrowLeft');
+  await expect(nav.getByRole('link', { name: '供应商', exact: true })).toBeHidden();
+  await nav.getByRole('button', { name: '展开采购管理菜单', exact: true }).press('ArrowRight');
+  await expect(nav.getByRole('link', { name: '供应商', exact: true })).toBeVisible();
+});
+test('mobile drawer uses the complete two-column menu and closes after navigating', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 }); await page.goto('/#/tables/search');
+  await page.getByRole('button', { name: '打开导航菜单', exact: true }).click();
+  const drawer = page.getByRole('dialog', { name: '导航菜单', exact: true });
+  await expect(drawer.getByRole('link', { name: '查询条件', exact: true })).toBeVisible();
+  await drawer.getByRole('link', { name: '数据汇总', exact: true }).click();
+  await expect(drawer).toHaveCount(0); await expect(page.locator('.catalog-feature-heading h2')).toHaveText('数据汇总');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  await page.getByRole('button', { name: '打开导航菜单', exact: true }).click();
+  await page.keyboard.press('Escape'); await expect(drawer).toHaveCount(0);
+  await expect(page.getByRole('button', { name: '打开导航菜单', exact: true })).toBeFocused();
+});
+test('mobile menu respects unsaved form navigation cancellation', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 }); await page.goto('/#/forms/basic');
+  await page.getByLabel('姓名', { exact: true }).fill('保留草稿');
+  await page.getByRole('button', { name: '打开导航菜单', exact: true }).click();
+  const drawer = page.getByRole('dialog', { name: '导航菜单', exact: true });
+  await drawer.getByRole('link', { name: '弹窗', exact: true }).click();
+  const guard = page.getByRole('dialog', { name: '离开当前示例', exact: true });
+  await guard.getByRole('button', { name: '取消', exact: true }).click(); await expect(drawer).toBeVisible();
+  await page.keyboard.press('Escape'); await expect(page.getByLabel('姓名', { exact: true })).toHaveValue('保留草稿');
+});

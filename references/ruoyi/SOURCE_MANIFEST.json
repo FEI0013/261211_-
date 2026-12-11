@@ -1,0 +1,482 @@
+{
+  "repository": "https://github.com/yangzongzhuan/RuoYi",
+  "commit": "d6708994364bfbb472c96380d6129e24303b3228",
+  "license": "MIT",
+  "normalization": "UTF-8; local file hashes, line endings may differ from Git blobs",
+  "files": [
+    {
+      "file": "references/ruoyi/controllers/DemoDialogController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoDialogController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoDialogController.java",
+      "sha256": "0011e7bb311332d564658f62ddf046b76b679378b49fb2deead6e45ed53356eb"
+    },
+    {
+      "file": "references/ruoyi/controllers/DemoFormController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoFormController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoFormController.java",
+      "sha256": "de4ed737d68e6c4bba9db40a4caac38a79416f7ab6b5d41af3c4e0b0377bb29d"
+    },
+    {
+      "file": "references/ruoyi/controllers/DemoIconController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoIconController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoIconController.java",
+      "sha256": "42f1c2cd25f903e5981c650118259dbbc34e8bf8c67867d2c2e786808ee03cc1"
+    },
+    {
+      "file": "references/ruoyi/controllers/DemoOperateController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoOperateController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoOperateController.java",
+      "sha256": "f7c856af03d9404b9ca9b5aeb2a2bf7c91873fa5a53696c16d9e8ddfa18ed44c"
+    },
+    {
+      "file": "references/ruoyi/controllers/DemoReportController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoReportController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoReportController.java",
+      "sha256": "93e631ca0d3c090b34182ca62c18d327ee49a226982a9240c2773b12fea804ea"
+    },
+    {
+      "file": "references/ruoyi/controllers/DemoTableController.java",
+      "upstreamPath": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoTableController.java",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/java/com/ruoyi/web/controller/demo/controller/DemoTableController.java",
+      "sha256": "b94c93649e1bc2168a2f8c265890cf8c39fe4ed06985a00ef27f142d3772d9a9"
+    },
+    {
+      "file": "references/ruoyi/templates/form/autocomplete.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/autocomplete.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/autocomplete.html",
+      "sha256": "69c4d6dff581b3962e152de1a5111193f1e53a5e2d4c62c50785c8856f5f60de"
+    },
+    {
+      "file": "references/ruoyi/templates/form/basic.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/basic.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/basic.html",
+      "sha256": "f1264c792563249d82f02a458c3abf68402fac614ecaa4aa9928d8d75b1bfc57"
+    },
+    {
+      "file": "references/ruoyi/templates/form/button.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/button.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/button.html",
+      "sha256": "6076d63502016e2b480778b4d783d19498547650f151f6c8b1fda0d84cf7d9bf"
+    },
+    {
+      "file": "references/ruoyi/templates/form/cards.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/cards.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/cards.html",
+      "sha256": "27c8598e417f215f17157effc66d14546c16294057c81d7ad94d36870d52b401"
+    },
+    {
+      "file": "references/ruoyi/templates/form/cxselect.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/cxselect.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/cxselect.html",
+      "sha256": "cc2f6b08ced5f8e13fcd5ca4bc9f1fdd561808a58e4b565327a7e31a060031cc"
+    },
+    {
+      "file": "references/ruoyi/templates/form/datetime.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/datetime.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/datetime.html",
+      "sha256": "a768825d98ba5ddb972dd53b9ec276c409937de030551e7c0b28e5b04f79716c"
+    },
+    {
+      "file": "references/ruoyi/templates/form/duallistbox.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/duallistbox.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/duallistbox.html",
+      "sha256": "495a967469a2cf0765220df2246075593bccf525e00e6fc3c35b9d4510d832b8"
+    },
+    {
+      "file": "references/ruoyi/templates/form/grid.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/grid.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/grid.html",
+      "sha256": "d2021da0adff3ca52879ee35d92bcc240d74b22cdf7ae82cf0bfeda196ba26e7"
+    },
+    {
+      "file": "references/ruoyi/templates/form/invoice.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/invoice.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/invoice.html",
+      "sha256": "9bf6cf931cbe5ec59e479e871961c7e9a1ca8689e162a6001a1432e19edff471"
+    },
+    {
+      "file": "references/ruoyi/templates/form/jasny.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/jasny.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/jasny.html",
+      "sha256": "dac8d55ac0ce9a2bdfc8ac869370052c637e5b8dee51267791d6a867311e1031"
+    },
+    {
+      "file": "references/ruoyi/templates/form/labels_tips.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/labels_tips.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/labels_tips.html",
+      "sha256": "a582606965fa2847b5438d0ced83ebec2089729bbbfca83ebb2511871e526234"
+    },
+    {
+      "file": "references/ruoyi/templates/form/localrefresh.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/localrefresh.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/localrefresh.html",
+      "sha256": "5181e5ba9fc3c7059ebf101943c13bc8e540dea6f781757d98d00b68d0af275b"
+    },
+    {
+      "file": "references/ruoyi/templates/form/progress_bars.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/progress_bars.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/progress_bars.html",
+      "sha256": "3e0b7e49f169cd4418ddc8bf4e3e2866c37d0ff539bbfc15b168c9c715f6260f"
+    },
+    {
+      "file": "references/ruoyi/templates/form/select.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/select.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/select.html",
+      "sha256": "7d7d46b7940fc15bad8367780c2bc08d1cc74279e857b7ae8913f73d2c1d6067"
+    },
+    {
+      "file": "references/ruoyi/templates/form/sortable.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/sortable.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/sortable.html",
+      "sha256": "c3e4cd3f9d16eca32c832b47fc86fcf6fdfbf413cb30228b49a8134aa2efe42f"
+    },
+    {
+      "file": "references/ruoyi/templates/form/summernote.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/summernote.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/summernote.html",
+      "sha256": "972c6f152fb608afd281e408bfdf7fc07bc1361aff0d38b3c40fd8ad390e956a"
+    },
+    {
+      "file": "references/ruoyi/templates/form/tabs_panels.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/tabs_panels.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/tabs_panels.html",
+      "sha256": "10481385c21536c7c2488454df3433322e3c456de7210743ac0186d0c1c930b7"
+    },
+    {
+      "file": "references/ruoyi/templates/form/timeline.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/timeline.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/timeline.html",
+      "sha256": "18297e6b9dca66a544308c6bb2706665b3d722889a017f4eb7cbebaf68f6b125"
+    },
+    {
+      "file": "references/ruoyi/templates/form/upload.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/upload.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/upload.html",
+      "sha256": "6e07406894f690a7fd68ba88df4b9118280458e8376256a62f8aa05a453a924b"
+    },
+    {
+      "file": "references/ruoyi/templates/form/validate.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/validate.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/validate.html",
+      "sha256": "4d40325873ff12c6eb5c82e472450295f1fcb5ac408a528385a8deb9d999abed"
+    },
+    {
+      "file": "references/ruoyi/templates/form/wizard.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/form/wizard.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/form/wizard.html",
+      "sha256": "de9e85c2b44570f323a154f085e0887a964d3c3249f19f4639d3a191a16c66ab"
+    },
+    {
+      "file": "references/ruoyi/templates/icon/fontawesome.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/icon/fontawesome.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/icon/fontawesome.html",
+      "sha256": "53db24d3de40f6eb15f25bcf8d3e555e850f7e2a80aaf770e2af0cbeb3778bfd"
+    },
+    {
+      "file": "references/ruoyi/templates/icon/glyphicons.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/icon/glyphicons.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/icon/glyphicons.html",
+      "sha256": "b37788c91444aefd6153b789110176fe43874eb65b06da6b4b901d001970790b"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/dialog.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/dialog.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/dialog.html",
+      "sha256": "1c78fedd6e1625ad55fc856e6d2c8ba55d55494ff549ed0933f5a8887a137e64"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/form.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/form.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/form.html",
+      "sha256": "b04a3dfd8deea113bd3900a20e8d6155704219d60fdf7bb4c024e77f928d5047"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/layer.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/layer.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/layer.html",
+      "sha256": "96a40a46b9b7d47dbdb4be546820208f5b36cccf2b55448cd3779f43d0cf3217"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table/check.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table/check.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table/check.html",
+      "sha256": "2a79c17ce37cf218e346c8735752280853d817ee5d032fd67823881f03491570"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table/frame1.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table/frame1.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table/frame1.html",
+      "sha256": "cd58a2b310810391795aeeba156da89c5889df54f65f04749897bcfce7843787"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table/frame2.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table/frame2.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table/frame2.html",
+      "sha256": "77fce7959d8c45a8b87858e7a5de4d57df7515e7f18e045ca9609b5a02a34dac"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table/parent.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table/parent.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table/parent.html",
+      "sha256": "b6265743f0cf7d630d0644547b6f03320231f7d21ef80432cac044b6b9a5cfa7"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table/radio.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table/radio.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table/radio.html",
+      "sha256": "b040b5544377eaf3b181aa5b4373be59d9d77b2bf3b80a800fb92201ff6e5eba"
+    },
+    {
+      "file": "references/ruoyi/templates/modal/table.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/modal/table.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/modal/table.html",
+      "sha256": "6f59d74b98a467e029f4060d2a28be9fbd3cdc01c9d1b933e2b6966fae3ac46d"
+    },
+    {
+      "file": "references/ruoyi/templates/operate/add.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/operate/add.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/operate/add.html",
+      "sha256": "7da47c6d348758f97ef12853c6d9f44ad7dc9202e7f85d4871db0a49a20535f1"
+    },
+    {
+      "file": "references/ruoyi/templates/operate/detail.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/operate/detail.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/operate/detail.html",
+      "sha256": "9946827ca105dc60bccecffe6a560a4e48fb0bb14dc87adcf3d892266cc35378"
+    },
+    {
+      "file": "references/ruoyi/templates/operate/edit.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/operate/edit.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/operate/edit.html",
+      "sha256": "7cb7e50a438b421ca27d271b87c18c9aa29ef89a3fb7498552606d54cf596e06"
+    },
+    {
+      "file": "references/ruoyi/templates/operate/other.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/operate/other.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/operate/other.html",
+      "sha256": "b19ec2a42542a818c25e84a420548045d4b819b8a1bae21a8fda5549340b3409"
+    },
+    {
+      "file": "references/ruoyi/templates/operate/table.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/operate/table.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/operate/table.html",
+      "sha256": "16fcccc5ef55fa9e84de92942d10fa93578530a70794600a1fc51a499b304885"
+    },
+    {
+      "file": "references/ruoyi/templates/report/echarts.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/report/echarts.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/report/echarts.html",
+      "sha256": "56e28ed01e8bba736ca51be61fc3d883135d979abb5bfa03eed21a0b3002e166"
+    },
+    {
+      "file": "references/ruoyi/templates/report/metrics.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/report/metrics.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/report/metrics.html",
+      "sha256": "f9c13d3f46fa11c6597311a156b0aab1e276bc2ccfb7ce8fb94e98488947c272"
+    },
+    {
+      "file": "references/ruoyi/templates/report/peity.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/report/peity.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/report/peity.html",
+      "sha256": "1b9fe366e8dedd9c54e20b8b652038d0ec011d3dcd2e261b873aa4ab4a87ad19"
+    },
+    {
+      "file": "references/ruoyi/templates/report/sparkline.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/report/sparkline.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/report/sparkline.html",
+      "sha256": "9ebd3fde8a29fbc76bac0f680bf601f79ac0415570864b8d45edc93e8520fa41"
+    },
+    {
+      "file": "references/ruoyi/templates/table/asynTree.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/asynTree.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/asynTree.html",
+      "sha256": "75f308bfa8575c42b79331ec38efbf17e485e6c5fed758852d7106bb9ca25537"
+    },
+    {
+      "file": "references/ruoyi/templates/table/button.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/button.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/button.html",
+      "sha256": "d3591093f27f39886387cc84469acf5ba13ac0ab226eb3056058bb91f26dd540"
+    },
+    {
+      "file": "references/ruoyi/templates/table/child.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/child.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/child.html",
+      "sha256": "41d1c6b596d998dde012d64e6385ec55ba2e2d25530d8c5af1618c9b5d8dbee8"
+    },
+    {
+      "file": "references/ruoyi/templates/table/cookie.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/cookie.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/cookie.html",
+      "sha256": "c90d412055cf4b6b261985f6068360a01f0689c1297a753b53a8bb021c957e4b"
+    },
+    {
+      "file": "references/ruoyi/templates/table/curd.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/curd.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/curd.html",
+      "sha256": "ff287560b8891c2a8147125f678d6ba1e39b79f04f064cd9a4fa49e90b77bf9e"
+    },
+    {
+      "file": "references/ruoyi/templates/table/customView.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/customView.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/customView.html",
+      "sha256": "66f1f7b31ac37986fe215a4087faaf8a3b7ccfae34f9688ba2bb588be9b9647b"
+    },
+    {
+      "file": "references/ruoyi/templates/table/data.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/data.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/data.html",
+      "sha256": "a6666452532b3307b87b3bb188c10f549ed6a93cb37ae0a65221c440e69cdf47"
+    },
+    {
+      "file": "references/ruoyi/templates/table/detail.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/detail.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/detail.html",
+      "sha256": "854a63f60fa0ac5e28f7253858d44313892a2332d7a26de1223d0f5ab8599dfc"
+    },
+    {
+      "file": "references/ruoyi/templates/table/dynamicColumns.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/dynamicColumns.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/dynamicColumns.html",
+      "sha256": "0326e4d698c80dfc5c3ef441424367f4e0570310235f0114a5907d5cab4b9ba0"
+    },
+    {
+      "file": "references/ruoyi/templates/table/editable.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/editable.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/editable.html",
+      "sha256": "031a70b666fe0fb94684a631654630d251cc3213506f04d8e146aa8d08f9df9b"
+    },
+    {
+      "file": "references/ruoyi/templates/table/event.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/event.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/event.html",
+      "sha256": "71bb605d405cd895f43556c0bd491fdc7f90056cb27722e5e8ba9af25b01a64d"
+    },
+    {
+      "file": "references/ruoyi/templates/table/export.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/export.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/export.html",
+      "sha256": "0c8f13e5697a335b418e11bd0cb23a4915d42ae93e932d90f23ab168ce408ff2"
+    },
+    {
+      "file": "references/ruoyi/templates/table/exportSelected.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/exportSelected.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/exportSelected.html",
+      "sha256": "41424a50fee52c83228e8530c0191e9fd052f32f93f42eafa2e03c8cb071932c"
+    },
+    {
+      "file": "references/ruoyi/templates/table/fixedColumns.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/fixedColumns.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/fixedColumns.html",
+      "sha256": "656c8d98e5833a431d03517f3eee48114ba8e04fe5a2876c4c22fca86b4570d2"
+    },
+    {
+      "file": "references/ruoyi/templates/table/footer.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/footer.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/footer.html",
+      "sha256": "0aba6b5b3e20a1c2d79bb2495bc7055d1e265d879321b45d7f4c3ed10c11ba40"
+    },
+    {
+      "file": "references/ruoyi/templates/table/groupHeader.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/groupHeader.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/groupHeader.html",
+      "sha256": "80b2c455f1810b2b757ade26b0525abdc29e80157a051a8e0584b172abbb2283"
+    },
+    {
+      "file": "references/ruoyi/templates/table/headerStyle.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/headerStyle.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/headerStyle.html",
+      "sha256": "fb80b212b306932ecb032914ce616404a8cf240a4d0f0b8de74321d87509d56f"
+    },
+    {
+      "file": "references/ruoyi/templates/table/image.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/image.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/image.html",
+      "sha256": "eec5bd94d78fd6fecca87ca2f80b2c118b5b2243f29aec86881e7922cd6d332d"
+    },
+    {
+      "file": "references/ruoyi/templates/table/multi.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/multi.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/multi.html",
+      "sha256": "dc89cb6adc545f7ce47c073af5e3d0eb18b36d6e0bb6198a63dcd1eca639d43f"
+    },
+    {
+      "file": "references/ruoyi/templates/table/other.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/other.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/other.html",
+      "sha256": "3863cd51dc06e20585b023ae4806cc515e4f43e279f26b59ed3b43a6ff5a5e43"
+    },
+    {
+      "file": "references/ruoyi/templates/table/pageGo.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/pageGo.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/pageGo.html",
+      "sha256": "487152009d301d0d221058411034f30c367db8cff3a1cb1ca8b2cdbddabd9dc7"
+    },
+    {
+      "file": "references/ruoyi/templates/table/params.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/params.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/params.html",
+      "sha256": "0c0d2cec527eb28e7917505675fe555980c9f9d5a696bf427abb48c768802b91"
+    },
+    {
+      "file": "references/ruoyi/templates/table/print.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/print.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/print.html",
+      "sha256": "4f3b593e8d69d80e8d4e7a0784cef419d6e4571f02ddec9321a0fec6c8ea5534"
+    },
+    {
+      "file": "references/ruoyi/templates/table/refresh.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/refresh.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/refresh.html",
+      "sha256": "c7bb8d8d3d8873bf23d089c04d25fa2366e4612348d14fec0ed2defc26b7518c"
+    },
+    {
+      "file": "references/ruoyi/templates/table/remember.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/remember.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/remember.html",
+      "sha256": "1d47ad3f8e7b2630192f284af2ccbfa94848e816906712a3ffd48a9edd491051"
+    },
+    {
+      "file": "references/ruoyi/templates/table/reorderColumns.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/reorderColumns.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/reorderColumns.html",
+      "sha256": "fdc0fafcce170a10d5bac546c27fc4a5a200f1c332a479d895cd79c84f403674"
+    },
+    {
+      "file": "references/ruoyi/templates/table/reorderRows.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/reorderRows.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/reorderRows.html",
+      "sha256": "7d917c7576fb6e387b0a825d5574b0e250948062bf884514a51a11a118680878"
+    },
+    {
+      "file": "references/ruoyi/templates/table/resizable.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/resizable.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/resizable.html",
+      "sha256": "7a70d571ae9fe5e039630f64c3d8eb7a4e5ae2533159db23b96a38f705a8a90a"
+    },
+    {
+      "file": "references/ruoyi/templates/table/search.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/search.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/search.html",
+      "sha256": "3b325b87cf1fd6de6408e019c37a463674beef58d8cdfd422f3cb6b55c6cdbef"
+    },
+    {
+      "file": "references/ruoyi/templates/table/subdata.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/subdata.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/subdata.html",
+      "sha256": "64266612ddaf98cecfcd6cfa42c73af865633ba5c5da6445c9b9ed132facb55f"
+    },
+    {
+      "file": "references/ruoyi/templates/table/textSearch.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/textSearch.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/textSearch.html",
+      "sha256": "a92be088ff48574bb4bef9d05d985aa52ac12e1d0ab5d3fdd70af574201ccfc4"
+    },
+    {
+      "file": "references/ruoyi/templates/table/virtualScroll.html",
+      "upstreamPath": "ruoyi-admin/src/main/resources/templates/demo/table/virtualScroll.html",
+      "url": "https://github.com/yangzongzhuan/RuoYi/blob/d6708994364bfbb472c96380d6129e24303b3228/ruoyi-admin/src/main/resources/templates/demo/table/virtualScroll.html",
+      "sha256": "a72d87d7408d5df98afde11a87b78065c62102c7955867fe30ab20cedf870d5a"
+    }
+  ]
+}

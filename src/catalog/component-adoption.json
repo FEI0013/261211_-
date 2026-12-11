@@ -1,0 +1,10 @@
+[
+ {"id":"components","name":"HOREY 组件系统","status":"权威源码","integration":"React 组件、Light / Dark Tokens","version":"组件源码 Git 树锁定","update":"组件站检查与构建","owner":"组件负责人待指派"},
+ {"id":"pmc","name":"PMC 项目中心","status":"已接入 · 本地构建","integration":"公共组件、主题、共享 AppShell","version":"本次构建清单","update":"重建并更新本地 18000","owner":"PMC 负责人待指派"},
+ {"id":"pim","name":"PIM 独立 HTML","status":"已接入 · 静态快照","integration":"公共组件、主题、共享 AppShell","version":"构建清单 SHA256","update":"重新生成 HTML 并同步 PMC","owner":"PIM 负责人待指派"},
+ {"id":"plm","name":"PLM 独立 HTML","status":"已接入 · 静态快照","integration":"公共组件、主题、共享 AppShell","version":"构建清单 SHA256","update":"重新生成 HTML 并同步 PMC","owner":"PLM 负责人待指派"},
+ {"id":"hcm","name":"HCM 独立 HTML","status":"已接入 · 静态快照","integration":"公共组件、主题、共享 AppShell","version":"构建清单 SHA256","update":"重新生成 HTML 并同步 PMC","owner":"HCM 负责人待指派"},
+ {"id":"panel","name":"Product Panel","status":"待逐页核验","integration":"共享 AppShell；现有 AG Grid / Semi UI","version":"不视为已统一","update":"逐页面核对后分批接入","owner":"前端负责人待指派"},
+ {"id":"inventory","name":"库存预测前端","status":"未直接接入","integration":"Vue 工程，独立界面实现","version":"跨框架方案待评估","update":"先确认设计及接入方案","owner":"库存负责人待指派"},
+ {"id":"legacy","name":"50106 / 50124–50126","status":"运行版本待核验","integration":"独立工作区 / 历史演示服务","version":"不可推断与 main 一致","update":"先核对进程、产物及来源","owner":"演示负责人待指派"}
+]

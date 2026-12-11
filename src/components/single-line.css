@@ -1,0 +1,43 @@
+/* Keep interface controls on one line; editable content keeps its own layout. */
+.ui-actions,.ui-form-actions,.ui-picker-toolbar,.ui-picker-pagination,.ui-modal-footer{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;min-width:0;scrollbar-width:thin}
+.ui-actions>*,.ui-form-actions>*,.ui-picker-toolbar>*,.ui-picker-pagination>*,.ui-modal-footer>*{flex-shrink:0}
+.ui-card-heading{gap:12px;padding:12px 16px;flex-wrap:nowrap;align-items:center;min-width:0}
+.ui-card-heading>div:first-child{display:flex;align-items:center;gap:12px;min-width:0;flex:1;overflow:hidden}
+.ui-card-heading h2{flex-shrink:0;font-size:13px;white-space:nowrap}
+.ui-card-heading p{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.6;margin:0}
+.ui-card-heading>.ui-actions{flex:0 1 auto;max-width:60%}
+.ui-card-body{padding:16px}
+.ui-stack{gap:12px}
+.ui-form-fields{gap:14px 16px}
+.ui-field>label,.ui-field-help{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ui-form-actions{margin-top:16px;padding-top:12px}
+.ui-form-inline{display:flex;align-items:flex-end;gap:12px;overflow-x:auto;scrollbar-width:thin}
+.ui-form-inline .ui-form-fields{display:flex;flex-wrap:nowrap;flex:1 0 auto;gap:12px}
+.ui-form-inline .ui-field{flex:0 0 180px;min-width:180px}
+.ui-form-inline .ui-form-actions{border:0;margin:0;padding:0;flex-shrink:0;align-self:flex-end;overflow:visible}
+.ui-choice-group{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto}
+.ui-choice-group>label{flex-shrink:0}
+.ui-modal-heading{padding:13px 16px;gap:12px;flex-wrap:nowrap}
+.ui-modal-heading h2{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ui-modal-heading>.icon-button{flex-shrink:0}
+.ui-modal-footer{padding:12px 16px}
+.ui-inline-between{min-width:0;white-space:nowrap;overflow-x:auto}
+.ui-picker-toolbar{margin-bottom:12px}
+.ui-wizard-steps{flex-wrap:nowrap;overflow-x:auto}
+.ui-wizard-steps button{white-space:nowrap;flex-shrink:0}
+.table-card .table-title-row{min-width:0;overflow-x:auto;scrollbar-width:thin;padding:12px 14px}
+.table-card .table-title-row>*{flex-shrink:0}
+.table-card .table-title{white-space:nowrap}
+.table-card .table-title h2{white-space:nowrap}
+.table-card .pagination,.table-card .page-controls,.table-card .table-summary,.table-card .column-filter-chips{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;scrollbar-width:thin}
+.table-card .column-filter-chip{flex-shrink:0;white-space:nowrap}
+.notice{flex-wrap:nowrap;min-width:0;white-space:nowrap;padding-block:9px}
+.notice>svg,.notice>time,.notice>.icon-button{flex-shrink:0}
+.notice>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.header-value-list>label>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}
+@media(max-width:600px){
+  .ui-card-heading,.ui-modal-heading,.ui-modal-footer{padding:11px 12px}
+  .ui-card-body{padding:12px}
+  .ui-card-heading>div:first-child{gap:8px}
+  .ui-card-heading>.ui-actions{max-width:58%}
+}

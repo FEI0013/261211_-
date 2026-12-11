@@ -1,0 +1,269 @@
+{
+  "name": "HOREY Blue",
+  "version": 6,
+  "defaultMode": "light",
+  "palette": {
+    "50": "#EFF6FF",
+    "100": "#DBEAFE",
+    "200": "#BFDBFE",
+    "300": "#93C5FD",
+    "400": "#60A5FA",
+    "500": "#3B82F6",
+    "600": "#2563EB",
+    "700": "#1D4ED8",
+    "800": "#1E40AF",
+    "900": "#1E3A8A",
+    "950": "#172554"
+  },
+  "modes": {
+    "light": {
+      "background": "#F6F8FC",
+      "surface": "#FFFFFF",
+      "raised": "#FFFFFF",
+      "subtle": "#F8FAFC",
+      "primary": "#2563EB",
+      "primaryHover": "#1D4ED8",
+      "primarySoft": "#EFF6FF",
+      "action": "#2563EB",
+      "actionHover": "#1D4ED8",
+      "onAction": "#FFFFFF",
+      "text": "#25324A",
+      "textSecondary": "#526887",
+      "textMuted": "#5B6B82",
+      "textDisabled": "#93A0B3",
+      "border": "#DFE5EE",
+      "borderStrong": "#7E8FA8",
+      "selection": "#E8F0FF",
+      "focus": "#2563EB",
+      "nav": "#EEF4FF",
+      "navText": "#334155",
+      "navSelected": "#E8F0FF",
+      "success": "#227A56",
+      "successSoft": "#EAF7F0",
+      "warning": "#8B5A12",
+      "warningSoft": "#FFF6E6",
+      "danger": "#B93D43",
+      "dangerSoft": "#FFF0F0",
+      "info": "#1D4ED8",
+      "infoSoft": "#EFF6FF",
+      "disabledSurface": "#EDF1F6",
+      "overlay": "#0B122066",
+      "shadow": "0 10px 35px #20386123",
+      "navSurface": "#F5F8FF",
+      "navHover": "#E1EBFC",
+      "navBorder": "#D5E2F7",
+      "navMuted": "#526887",
+      "navBadge": "#DBEAFE",
+      "navSelectedText": "#2563EB",
+      "navBadgeText": "#1D4ED8",
+      "inverseSurface": "#172554",
+      "onInverse": "#FFFFFF",
+      "shadowColor": "#172554"
+    },
+    "dark": {
+      "background": "#11151C",
+      "surface": "#1B222D",
+      "raised": "#293343",
+      "subtle": "#232D3B",
+      "primary": "#8CB8FF",
+      "primaryHover": "#B6D1FF",
+      "primarySoft": "#233853",
+      "action": "#2563EB",
+      "actionHover": "#1D4ED8",
+      "onAction": "#FFFFFF",
+      "text": "#E6EBF2",
+      "textSecondary": "#B9C5D6",
+      "textMuted": "#9CAEC5",
+      "textDisabled": "#65758D",
+      "border": "#344255",
+      "borderStrong": "#73859D",
+      "selection": "#2A4468",
+      "focus": "#8CB8FF",
+      "nav": "#1E2D46",
+      "navText": "#DBE7FA",
+      "navSelected": "#294365",
+      "success": "#80D2B1",
+      "successSoft": "#1B332D",
+      "warning": "#EFC780",
+      "warningSoft": "#3B3020",
+      "danger": "#F8A1AA",
+      "dangerSoft": "#3C2630",
+      "info": "#A6C8FF",
+      "infoSoft": "#223651",
+      "disabledSurface": "#25303E",
+      "overlay": "#070B12A6",
+      "shadow": "0 14px 40px #05091066",
+      "navSurface": "#253750",
+      "navHover": "#243D5F",
+      "navBorder": "#344E70",
+      "navMuted": "#AABDD8",
+      "navBadge": "#304B70",
+      "navSelectedText": "#C4DCFF",
+      "navBadgeText": "#C4DCFF",
+      "inverseSurface": "#121A25",
+      "onInverse": "#E6EBF2",
+      "shadowColor": "#050910"
+    }
+  },
+  "cssVariables": {
+    "background": "--ui-bg",
+    "surface": "--ui-surface",
+    "raised": "--ui-raised",
+    "subtle": "--ui-subtle",
+    "primary": "--ui-primary",
+    "primaryHover": "--ui-primary-hover",
+    "primarySoft": "--ui-primary-soft",
+    "action": "--ui-action-bg",
+    "actionHover": "--ui-action-hover",
+    "onAction": "--ui-on-action",
+    "text": "--ui-text",
+    "textSecondary": "--ui-label",
+    "textMuted": "--ui-muted",
+    "textDisabled": "--ui-text-disabled",
+    "border": "--ui-border",
+    "borderStrong": "--ui-border-strong",
+    "selection": "--ui-selection",
+    "focus": "--ui-focus",
+    "nav": "--ui-nav",
+    "navText": "--ui-nav-text",
+    "navSelected": "--ui-nav-selected",
+    "success": "--ui-success",
+    "successSoft": "--ui-success-soft",
+    "warning": "--ui-warning",
+    "warningSoft": "--ui-warning-soft",
+    "danger": "--ui-danger",
+    "dangerSoft": "--ui-danger-soft",
+    "info": "--ui-info",
+    "infoSoft": "--ui-info-soft",
+    "disabledSurface": "--ui-disabled-surface",
+    "overlay": "--ui-overlay",
+    "shadow": "--ui-shadow",
+    "navSurface": "--ui-nav-surface",
+    "navHover": "--ui-nav-hover",
+    "navBorder": "--ui-nav-border",
+    "navMuted": "--ui-nav-muted",
+    "navBadge": "--ui-nav-badge",
+    "navSelectedText": "--ui-nav-selected-text",
+    "navBadgeText": "--ui-nav-badge-text",
+    "inverseSurface": "--ui-inverse-surface",
+    "onInverse": "--ui-on-inverse",
+    "shadowColor": "--ui-shadow-color"
+  },
+  "layout": {
+    "controlHeight": 34,
+    "compactHeight": 32,
+    "tableRowHeight": 40,
+    "radius": 6,
+    "cardRadius": 10,
+    "focusWidth": 2,
+    "focusOffset": 2,
+    "spacing": [
+      4,
+      8,
+      12,
+      16,
+      24
+    ]
+  },
+  "chartSeries": {
+    "light": [
+      "#2563EB",
+      "#4B74AD",
+      "#1E40AF",
+      "#7C94BC"
+    ],
+    "dark": [
+      "#8CB8FF",
+      "#B6D1FF",
+      "#78A1D5",
+      "#B3BDCF"
+    ]
+  },
+  "contrastPairs": [
+    {
+      "foreground": "text",
+      "background": "surface",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "textSecondary",
+      "background": "surface",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "textMuted",
+      "background": "background",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "primary",
+      "background": "surface",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "onAction",
+      "background": "action",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "onAction",
+      "background": "actionHover",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "success",
+      "background": "successSoft",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "warning",
+      "background": "warningSoft",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "danger",
+      "background": "dangerSoft",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "info",
+      "background": "infoSoft",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "navText",
+      "background": "nav",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "borderStrong",
+      "background": "surface",
+      "minimum": 3
+    },
+    {
+      "foreground": "focus",
+      "background": "surface",
+      "minimum": 3
+    },
+    {
+      "foreground": "navMuted",
+      "background": "nav",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "navSelectedText",
+      "background": "navSelected",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "navBadgeText",
+      "background": "navBadge",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "onInverse",
+      "background": "inverseSurface",
+      "minimum": 4.5
+    }
+  ]
+}

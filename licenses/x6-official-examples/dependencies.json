@@ -1,0 +1,90 @@
+[
+  {
+    "name": "@antv/x6-react-shape",
+    "version": "3.0.1",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/@antv__x6-react-shape@3.0.1/LICENSE"
+    ]
+  },
+  {
+    "name": "@antv/x6-react-components",
+    "version": "2.0.9",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/@antv__x6-react-components@2.0.9/LICENSE"
+    ]
+  },
+  {
+    "name": "@antv/layout",
+    "version": "0.3.25",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/@antv__layout@0.3.25/LICENSE"
+    ]
+  },
+  {
+    "name": "@antv/hierarchy",
+    "version": "0.6.14",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/@antv__hierarchy@0.6.14/LICENSE"
+    ]
+  },
+  {
+    "name": "antd",
+    "version": "5.29.3",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/antd@5.29.3/LICENSE"
+    ]
+  },
+  {
+    "name": "@ant-design/icons",
+    "version": "6.3.4",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/@ant-design__icons@6.3.4/LICENSE"
+    ]
+  },
+  {
+    "name": "elkjs",
+    "version": "0.8.2",
+    "license": "EPL-2.0",
+    "files": [
+      "licenses/x6-official-examples/elkjs@0.8.2/LICENSE.md"
+    ]
+  },
+  {
+    "name": "dagre",
+    "version": "0.8.5",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/dagre@0.8.5/LICENSE"
+    ]
+  },
+  {
+    "name": "insert-css",
+    "version": "2.0.0",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/insert-css@2.0.0/LICENSE"
+    ]
+  },
+  {
+    "name": "classnames",
+    "version": "2.5.1",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/classnames@2.5.1/LICENSE"
+    ]
+  },
+  {
+    "name": "react-router-dom",
+    "version": "7.8.2",
+    "license": "MIT",
+    "files": [
+      "licenses/x6-official-examples/react-router-dom@7.8.2/LICENSE.md"
+    ]
+  }
+]

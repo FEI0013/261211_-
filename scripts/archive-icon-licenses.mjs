@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+const fa = 'licenses/font-awesome@4.7.0', glyph = 'licenses/bootstrap-glyphicons@3.4.1';
+fs.mkdirSync(fa,{recursive:true}); fs.mkdirSync(glyph,{recursive:true});
+const downloaded = '.demo-runtime/icon-sources/bootstrap-3.4.1/LICENSE';
+const mit = fs.readFileSync(fs.existsSync(downloaded)?downloaded:glyph+'/LICENSE','utf8');
+fs.writeFileSync(glyph+'/LICENSE',mit);
+fs.writeFileSync(glyph+'/NOTICE','Glyphicons Halflings — https://glyphicons.com/\nBundled unchanged with Bootstrap 3.4.1. The official Bootstrap documentation makes these bundled glyphs available for Bootstrap free of cost and requests a link back to Glyphicons where possible.\nhttps://getbootstrap.com/docs/3.4/components/#glyphicons\nOnly the original WOFF2 font is used; Bootstrap CSS/JS are not executed.\n');
+const response = await fetch('https://openfontlicense.org/documents/OFL.txt'); if(!response.ok)throw new Error('Font license unavailable'); const ofl = await response.text(), license = ofl.slice(ofl.indexOf('SIL OPEN FONT LICENSE Version'));
+if(!license.startsWith('SIL OPEN FONT LICENSE Version 1.1'))throw new Error('Unexpected license');
+fs.writeFileSync(fa+'/FONT-LICENSE.txt','Font Awesome 4.7.0 by Dave Gandy — http://fontawesome.io\nOriginal font binary and its embedded notices are preserved unchanged.\n\n'+license);
+fs.writeFileSync(fa+'/CSS-LICENSE.txt','Font Awesome 4.7.0 by Dave Gandy — http://fontawesome.io\nMIT License (CSS/LESS/SCSS); original CSS header is retained in references/icon-libraries/font-awesome-4.7.0/source.css.\n\n'+mit.slice(mit.indexOf('Permission is hereby granted')));
+fs.writeFileSync(fa+'/NOTICE','Font Awesome by Dave Gandy — http://fontawesome.io\nFont: SIL OFL 1.1; CSS/LESS/SCSS: MIT. License declaration: https://fontawesome.com/v4/license/\nPackage source: https://registry.npmjs.org/font-awesome/-/font-awesome-4.7.0.tgz\nOnly unmodified font assets and CSS character metadata are used. Brand marks retain their owners’ rights.\n');
+console.log('已归档图标字体、CSS 与 Glyphicons 来源授权。');

@@ -1,0 +1,35 @@
+.table-view-switch{display:flex;align-items:center;gap:5px;white-space:nowrap;color:var(--ui-muted);font-size:11px}.table-view-switch select{height:32px;min-width:85px;padding:4px 7px;border:1px solid var(--ui-border);border-radius:5px;color:var(--ui-label);background:var(--ui-surface)}
+.record-row-menu{z-index:1200}.record-row-menu-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ui-border);padding:2px 2px 8px;margin-bottom:5px;font-size:12px}.record-row-menu-actions{display:grid;gap:3px}.record-row-menu-actions>div,.record-row-menu-actions>span{display:contents}.record-row-menu-actions button,.record-row-menu-actions a{width:100%;text-align:left;justify-content:flex-start;white-space:normal;min-height:32px}.record-row-menu-actions button:focus-visible{outline:2px solid var(--ui-primary);outline-offset:-2px}
+/* Compact cards keep image, identity and actions in separate, non-overlapping rows. */
+.record-card-scroll{overflow:auto}
+.ui-record-cards.record-compact-cards{grid-template-columns:repeat(auto-fill,minmax(min(168px,100%),1fr));gap:6px;padding:8px;align-items:start}
+.ui-record-cards.record-compact-cards.record-image-cards{grid-template-columns:repeat(auto-fill,minmax(min(144px,100%),1fr))}
+.ui-record-cards.record-compact-cards article{position:relative;display:flex;flex-direction:column;gap:4px;min-width:0;padding:6px}
+.ui-record-cards.record-compact-cards article>.record-card-toolbar:first-child{display:flex;align-items:center;justify-content:space-between;gap:6px;height:24px;min-height:24px;margin:0}
+.record-card-toolbar>input{width:14px;height:14px;margin:0;flex-shrink:0}
+.ui-record-cards.record-compact-cards .record-card-actions{display:flex;align-items:center;justify-content:flex-end;gap:3px;min-width:0}
+.ui-record-cards.record-compact-cards .record-card-actions .button{min-height:24px;height:24px;padding:2px 5px;line-height:18px;font-size:10px}
+.ui-record-cards.record-compact-cards .record-card-actions .record-card-action-trigger{width:26px;padding:2px;justify-content:center}
+.ui-record-cards.record-compact-cards .record-card-heading{min-width:0;min-height:28px;margin:0;display:block}
+.ui-record-cards.record-compact-cards .record-card-title{min-width:0;width:100%}
+.ui-record-cards.record-compact-cards .record-card-title>strong,.ui-record-cards.record-compact-cards .record-card-open{width:100%;height:28px;min-height:28px;padding:0;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;white-space:normal;overflow-wrap:anywhere;text-align:left;font-family:inherit;font-size:11px;line-height:14px;font-weight:500;color:var(--ui-text);background:transparent;border:0}
+.ui-record-cards.record-compact-cards .record-card-open{font-family:inherit;font-size:11px;line-height:14px;font-weight:500;cursor:pointer}
+.ui-record-cards.record-compact-cards .record-card-open:hover{color:var(--ui-primary)}
+.record-photo{margin:0}
+.record-photo>button:first-child{display:flex;align-items:center;justify-content:center;width:100%;height:78px;min-height:78px;padding:3px;border:1px solid var(--ui-border);border-radius:4px;background:var(--ui-surface);color:var(--ui-muted);font-size:11px}
+.record-photo img{width:100%;height:100%;object-fit:contain}
+.record-photo .record-photo-retry{margin-top:3px;font-size:10px}
+.record-image-error{display:grid;gap:10px;justify-items:center;color:var(--ui-muted)}
+.ui-record-cards.record-compact-cards dl{font-size:10px;line-height:17px;margin:0;min-width:0}
+.ui-record-cards.record-compact-cards dl>div{gap:5px;min-width:0}
+.ui-record-cards.record-compact-cards dt{flex-shrink:0;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ui-record-cards.record-compact-cards dd{min-width:0;text-align:right}
+.record-card-fields{font-size:10px;min-width:0;color:var(--ui-muted)}
+.record-card-fields>summary{cursor:pointer;line-height:18px}.record-card-fields>summary>span{margin-left:4px;font-variant-numeric:tabular-nums}
+.record-card-fields[open]>dl{margin-top:5px}
+@media(max-width:520px){.ui-record-cards.record-compact-cards,.ui-record-cards.record-compact-cards.record-image-cards{grid-template-columns:repeat(auto-fill,minmax(min(140px,100%),1fr))}.table-view-switch{margin-left:0}.record-row-menu{max-width:calc(100vw - 24px)}}
+.business-table-root .pagination{display:flex;align-items:center;flex-wrap:nowrap;gap:12px;overflow-x:auto;min-width:0}
+.business-table-root .pagination-info{display:flex;align-items:center;gap:12px;min-width:0;flex-shrink:0}
+.business-table-root .pagination .table-summary{display:flex;align-items:center;gap:8px;border:0;padding:0;margin:0;background:transparent;white-space:nowrap;min-height:0;flex-shrink:0}
+.business-table-root .pagination .table-summary select{max-width:108px;padding:3px 4px;font-size:10px}.business-table-root .pagination .table-summary span{font-size:10px}
+.business-table-root .pagination .page-controls{flex-shrink:0;margin-left:auto}

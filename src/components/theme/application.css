@@ -1,0 +1,28 @@
+/* Shared component states. No layout changes or color inversion. */
+.ui-button.ui-primary{background:var(--ui-action-bg);border-color:var(--ui-action-bg);color:var(--ui-on-action)}
+.ui-button.ui-primary:hover:enabled{background:var(--ui-action-hover);border-color:var(--ui-action-hover)}
+.ui-button.ui-success{background:var(--ui-success-soft);border-color:var(--ui-success);color:var(--ui-success)}
+.ui-button.ui-warning{background:var(--ui-warning-soft);border-color:var(--ui-warning);color:var(--ui-warning)}
+.ui-notice-info{background:var(--ui-info-soft);color:var(--ui-info)}
+.ui-switch input:before{background:var(--ui-on-action)}
+.ui-switch input:checked{background:var(--ui-action-bg)}
+:is(.ui-modal,.record-dialog,.paste-dialog,.header-filter-dialog,.import-dialog){background:var(--ui-raised);color:var(--ui-text);box-shadow:var(--ui-shadow)}
+:is(.ui-modal,.record-dialog,.paste-dialog,.header-filter-dialog,.import-dialog)::backdrop{background:var(--ui-overlay)}
+.ui-modal-heading,.ui-modal-footer{background:var(--ui-raised)}
+:is(.ui-field input,.ui-field select,.ui-field textarea,.ui-search input,.ui-report-filter select,.ui-report-filter input:not([type=checkbox]),.ui-icon-toolbar input,.ui-icon-toolbar select,.record-fields input,.record-fields select,.grid-search,.sort-control){border-color:var(--ui-border-strong)}
+:is(input,textarea)::placeholder{color:var(--ui-muted);opacity:1}
+:is(input,select,textarea):disabled{color:var(--ui-text-disabled);background:var(--ui-disabled-surface)}
+.ui-rich-editor .tiptap,.ui-rich-source textarea{background:var(--ui-surface);color:var(--ui-text)}
+.ui-rich-source textarea{border-color:var(--ui-border-strong)}
+.ui-rich-editor .tiptap th{background:var(--ui-subtle)}
+.ui-rich-editor .tiptap .selectedCell:after{background:color-mix(in srgb,var(--ui-primary) 20%,transparent)}
+.ui-rich-editor .tiptap ::selection{background:var(--ui-selection)}
+.saving-overlay{background:color-mix(in srgb,var(--ui-surface) 75%,transparent);color:var(--ui-primary)}
+.table-card .change-state.has-changes,.dirty-child-row{color:var(--ui-primary)}
+@media print{
+  :root{color-scheme:light!important;background:#fff!important;color:#25324A!important}
+  body{background:#fff!important;color:#25324A!important}
+  body>.print-document{background:#fff!important;color:#25324A!important;--ui-surface:#fff;--ui-subtle:#F8FAFC;--ui-text:#25324A;--ui-label:#526887;--ui-muted:#5B6B82;--ui-border:#DFE5EE;--ui-primary:#2563EB;--ui-bg:#fff}
+}
+
+.ui-theme-menu-item.button{display:flex;align-items:center;gap:8px;justify-content:flex-start;width:100%;min-height:32px;height:auto;padding:7px 10px;border:0;border-radius:5px;background:transparent;color:var(--ui-text);font-size:12px;white-space:nowrap}.ui-theme-menu-item.button:hover:enabled{background:var(--ui-subtle)}

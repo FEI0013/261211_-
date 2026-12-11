@@ -1,0 +1,567 @@
+[
+  {
+    "id": "animation/case/demo/oscp.ts",
+    "category": "animation / case",
+    "title": "OSCP 活动"
+  },
+  {
+    "id": "animation/case/demo/scattering.ts",
+    "category": "animation / case",
+    "title": "炫酷散射动画"
+  },
+  {
+    "id": "animation/case/demo/route-planning.ts",
+    "category": "animation / case",
+    "title": "路线规划图"
+  },
+  {
+    "id": "animation/usage/demo/basic.ts",
+    "category": "animation / usage",
+    "title": "基本使用"
+  },
+  {
+    "id": "animation/usage/demo/composition.ts",
+    "category": "animation / usage",
+    "title": "组合动画"
+  },
+  {
+    "id": "animation/usage/demo/control.ts",
+    "category": "animation / usage",
+    "title": "控制动画播放"
+  },
+  {
+    "id": "animation/usage/demo/edge.ts",
+    "category": "animation / usage",
+    "title": "边动画"
+  },
+  {
+    "id": "animation/usage/demo/custom-attr.ts",
+    "category": "animation / usage",
+    "title": "自定义属性动画"
+  },
+  {
+    "id": "animation/usage/demo/breathing-circle.ts",
+    "category": "animation / usage",
+    "title": "呼吸效果"
+  },
+  {
+    "id": "animation/usage/demo/ripple-circle.ts",
+    "category": "animation / usage",
+    "title": "涟漪效果"
+  },
+  {
+    "id": "animation/usage/demo/css.ts",
+    "category": "animation / usage",
+    "title": "CSS动画"
+  },
+  {
+    "id": "edge/connector/demo/normal.ts",
+    "category": "edge / connector",
+    "title": "默认连线"
+  },
+  {
+    "id": "edge/connector/demo/rounded.ts",
+    "category": "edge / connector",
+    "title": "圆角连线"
+  },
+  {
+    "id": "edge/connector/demo/smooth.ts",
+    "category": "edge / connector",
+    "title": "平滑连线（三次贝塞尔曲线）"
+  },
+  {
+    "id": "edge/connector/demo/jumpover.ts",
+    "category": "edge / connector",
+    "title": "跳线"
+  },
+  {
+    "id": "edge/connector/demo/curve.ts",
+    "category": "edge / connector",
+    "title": "二次贝塞尔曲线"
+  },
+  {
+    "id": "edge/connector/demo/wobble.ts",
+    "category": "edge / connector",
+    "title": "随机摇摆线"
+  },
+  {
+    "id": "edge/connector/demo/multiple-smooth-edges.ts",
+    "category": "edge / connector",
+    "title": "多条光滑曲线"
+  },
+  {
+    "id": "edge/edge/demo/edge.ts",
+    "category": "edge / edge",
+    "title": "默认边"
+  },
+  {
+    "id": "edge/edge/demo/gradient.ts",
+    "category": "edge / edge",
+    "title": "渐变背景色"
+  },
+  {
+    "id": "edge/edge/demo/cross-fill.ts",
+    "category": "edge / edge",
+    "title": "交错背景色"
+  },
+  {
+    "id": "edge/edge/demo/shape-on-edge.ts",
+    "category": "edge / edge",
+    "title": "沿边长度方向上的图形"
+  },
+  {
+    "id": "edge/edge/demo/custom-click-event.ts",
+    "category": "edge / edge",
+    "title": "自定义点击事件"
+  },
+  {
+    "id": "edge/label/demo/render-with-svg.ts",
+    "category": "edge / label",
+    "title": "使用 SVG 渲染 Label"
+  },
+  {
+    "id": "edge/label/demo/render-with-html.ts",
+    "category": "edge / label",
+    "title": "使用 HTML 渲染 Label"
+  },
+  {
+    "id": "edge/label/demo/render-with-react.tsx",
+    "category": "edge / label",
+    "title": "使用 React 渲染 Label"
+  },
+  {
+    "id": "edge/label/demo/multi-labels.ts",
+    "category": "edge / label",
+    "title": "渲染多个 Label"
+  },
+  {
+    "id": "edge/label/demo/label-along-path.ts",
+    "category": "edge / label",
+    "title": "沿路径的 Label"
+  },
+  {
+    "id": "edge/marker/demo/native-markers.ts",
+    "category": "edge / marker",
+    "title": "内置箭头"
+  },
+  {
+    "id": "edge/marker/demo/path-marker.ts",
+    "category": "edge / marker",
+    "title": "使用 path 自定义箭头"
+  },
+  {
+    "id": "edge/marker/demo/shape-marker.ts",
+    "category": "edge / marker",
+    "title": "使用图形元素自定义箭头"
+  },
+  {
+    "id": "edge/marker/demo/image-marker.ts",
+    "category": "edge / marker",
+    "title": "使用 image 自定义箭头"
+  },
+  {
+    "id": "edge/marker/demo/custom-marker.ts",
+    "category": "edge / marker",
+    "title": "自定义复杂箭头"
+  },
+  {
+    "id": "edge/router/demo/normal.ts",
+    "category": "edge / router",
+    "title": "默认路由"
+  },
+  {
+    "id": "edge/router/demo/orth-normal.ts",
+    "category": "edge / router",
+    "title": "拐线"
+  },
+  {
+    "id": "edge/router/demo/orth-vertices.ts",
+    "category": "edge / router",
+    "title": "正交线"
+  },
+  {
+    "id": "edge/router/demo/er-normal.ts",
+    "category": "edge / router",
+    "title": "关系路由"
+  },
+  {
+    "id": "edge/router/demo/er-center.ts",
+    "category": "edge / router",
+    "title": "关系路由"
+  },
+  {
+    "id": "edge/router/demo/manhattan.ts",
+    "category": "edge / router",
+    "title": "智能路由"
+  },
+  {
+    "id": "edge/router/demo/metro.ts",
+    "category": "edge / router",
+    "title": "智能地铁路由"
+  },
+  {
+    "id": "edge/router/demo/one-side.ts",
+    "category": "edge / router",
+    "title": "单侧路由"
+  },
+  {
+    "id": "edge/router/demo/custom-random-router.ts",
+    "category": "edge / router",
+    "title": "自定义随机路由"
+  },
+  {
+    "id": "edge/tool/demo/vertices.ts",
+    "category": "edge / tool",
+    "title": "调整顶点"
+  },
+  {
+    "id": "edge/tool/demo/segments.ts",
+    "category": "edge / tool",
+    "title": "调整线段"
+  },
+  {
+    "id": "edge/tool/demo/button.ts",
+    "category": "edge / tool",
+    "title": "自定义按钮"
+  },
+  {
+    "id": "edge/tool/demo/button-remove.ts",
+    "category": "edge / tool",
+    "title": "删除按钮"
+  },
+  {
+    "id": "edge/tool/demo/arrowheads.ts",
+    "category": "edge / tool",
+    "title": "调整箭头"
+  },
+  {
+    "id": "edge/tool/demo/boundary.ts",
+    "category": "edge / tool",
+    "title": "包围框"
+  },
+  {
+    "id": "edge/tool/demo/context-menu.tsx",
+    "category": "edge / tool",
+    "title": "右键菜单"
+  },
+  {
+    "id": "edge/tool/demo/tooltip.tsx",
+    "category": "edge / tool",
+    "title": "Tooltip"
+  },
+  {
+    "id": "layout/general/demo/grid.ts",
+    "category": "layout / general",
+    "title": "网格布局"
+  },
+  {
+    "id": "layout/general/demo/circle.ts",
+    "category": "layout / general",
+    "title": "环形布局"
+  },
+  {
+    "id": "layout/general/demo/dagre.ts",
+    "category": "layout / general",
+    "title": "Dagre"
+  },
+  {
+    "id": "layout/general/demo/ellipse.ts",
+    "category": "layout / general",
+    "title": "椭圆布局"
+  },
+  {
+    "id": "layout/general/demo/concentric-circles.ts",
+    "category": "layout / general",
+    "title": "同心圆布局"
+  },
+  {
+    "id": "layout/general/demo/force.ts",
+    "category": "layout / general",
+    "title": "力导向布局"
+  },
+  {
+    "id": "layout/tree/demo/mindmap.ts",
+    "category": "layout / tree",
+    "title": "脑图树"
+  },
+  {
+    "id": "node/custom-node/demo/custom-with-svg.ts",
+    "category": "node / custom-node",
+    "title": "使用 SVG 自定义节点"
+  },
+  {
+    "id": "node/custom-node/demo/cylinder.ts",
+    "category": "node / custom-node",
+    "title": "Cylinder"
+  },
+  {
+    "id": "node/custom-node/demo/custom-icon-with-svg.ts",
+    "category": "node / custom-node",
+    "title": "使用 SVG 自定义图标"
+  },
+  {
+    "id": "node/custom-node/demo/custom-with-react.tsx",
+    "category": "node / custom-node",
+    "title": "使用 React 自定节点"
+  },
+  {
+    "id": "node/custom-node/demo/switch.ts",
+    "category": "node / custom-node",
+    "title": "自定义开关节点"
+  },
+  {
+    "id": "node/group/demo/embedding-nodes.ts",
+    "category": "node / group",
+    "title": "嵌套节点"
+  },
+  {
+    "id": "node/group/demo/embedding-edges.ts",
+    "category": "node / group",
+    "title": "自动更新边的父节点"
+  },
+  {
+    "id": "node/group/demo/embedding-by-dnd.ts",
+    "category": "node / group",
+    "title": "拖入/拖出父节点"
+  },
+  {
+    "id": "node/group/demo/restrict-movement.ts",
+    "category": "node / group",
+    "title": "限制子节点的移动范围"
+  },
+  {
+    "id": "node/group/demo/expand-shrink.ts",
+    "category": "node / group",
+    "title": "自动扩展/收缩父节点"
+  },
+  {
+    "id": "node/group/demo/collapsable.ts",
+    "category": "node / group",
+    "title": "折叠/展开父节点"
+  },
+  {
+    "id": "node/native-node/demo/rect.ts",
+    "category": "node / native-node",
+    "title": "Rectangle"
+  },
+  {
+    "id": "node/native-node/demo/ellipse.ts",
+    "category": "node / native-node",
+    "title": "Ellipse"
+  },
+  {
+    "id": "node/native-node/demo/circle.ts",
+    "category": "node / native-node",
+    "title": "Circle"
+  },
+  {
+    "id": "node/native-node/demo/path.ts",
+    "category": "node / native-node",
+    "title": "Path"
+  },
+  {
+    "id": "node/native-node/demo/polygon.ts",
+    "category": "node / native-node",
+    "title": "Polygon"
+  },
+  {
+    "id": "node/native-node/demo/polyline.ts",
+    "category": "node / native-node",
+    "title": "Polyline"
+  },
+  {
+    "id": "node/native-node/demo/image.ts",
+    "category": "node / native-node",
+    "title": "Image"
+  },
+  {
+    "id": "node/native-node/demo/text-block.ts",
+    "category": "node / native-node",
+    "title": "文本"
+  },
+  {
+    "id": "node/port/demo/default.ts",
+    "category": "node / port",
+    "title": "默认连接桩"
+  },
+  {
+    "id": "node/port/demo/group.ts",
+    "category": "node / port",
+    "title": "使用 Group 定义连接桩样式"
+  },
+  {
+    "id": "node/port/demo/dynamic.ts",
+    "category": "node / port",
+    "title": "添加或移除连接桩"
+  },
+  {
+    "id": "node/port/demo/connect-to-port.ts",
+    "category": "node / port",
+    "title": "连接到连接桩"
+  },
+  {
+    "id": "node/port/demo/render-port-with-react.tsx",
+    "category": "node / port",
+    "title": "使用 React 渲染连接桩"
+  },
+  {
+    "id": "node/port/demo/label.ts",
+    "category": "node / port",
+    "title": "连接桩标签"
+  },
+  {
+    "id": "node/port/demo/port-position-absolute.ts",
+    "category": "node / port",
+    "title": "绝对定位的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-side.ts",
+    "category": "node / port",
+    "title": "沿矩形边框均匀分布的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-line.ts",
+    "category": "node / port",
+    "title": "沿任意直线均匀分布的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-ellipse-spread.ts",
+    "category": "node / port",
+    "title": "沿椭圆均匀分布的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-ellipse.ts",
+    "category": "node / port",
+    "title": "沿椭圆分布的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-ellipse-compensation.ts",
+    "category": "node / port",
+    "title": "沿圆弧自动旋转的连接桩"
+  },
+  {
+    "id": "node/port/demo/port-position-custom.ts",
+    "category": "node / port",
+    "title": "自定义连接桩位置"
+  },
+  {
+    "id": "node/port/demo/port-label-position-side.ts",
+    "category": "node / port",
+    "title": "位于连接桩一侧的标签"
+  },
+  {
+    "id": "node/port/demo/port-label-position-in-out.ts",
+    "category": "node / port",
+    "title": "位于节点内部或外部的标签"
+  },
+  {
+    "id": "node/port/demo/port-label-position-radial.ts",
+    "category": "node / port",
+    "title": "位于椭圆外围的标签"
+  },
+  {
+    "id": "node/tool/demo/button.ts",
+    "category": "node / tool",
+    "title": "自定义按钮"
+  },
+  {
+    "id": "node/tool/demo/button-remove.ts",
+    "category": "node / tool",
+    "title": "删除按钮"
+  },
+  {
+    "id": "node/tool/demo/boundary.ts",
+    "category": "node / tool",
+    "title": "包围框"
+  },
+  {
+    "id": "node/tool/demo/editable.ts",
+    "category": "node / tool",
+    "title": "文本编辑"
+  },
+  {
+    "id": "node/tool/demo/port-tooltip.tsx",
+    "category": "node / tool",
+    "title": "连接桩 ToolTip"
+  },
+  {
+    "id": "showcase/practices/demo/agentFlow.ts",
+    "category": "showcase / practices",
+    "title": "智能体流程编排"
+  },
+  {
+    "id": "showcase/practices/demo/flowchart.ts",
+    "category": "showcase / practices",
+    "title": "流程图"
+  },
+  {
+    "id": "showcase/practices/demo/dag.tsx",
+    "category": "showcase / practices",
+    "title": "人工智能建模 DAG 图"
+  },
+  {
+    "id": "showcase/practices/demo/dataProcessingDag.tsx",
+    "category": "showcase / practices",
+    "title": "数据加工 DAG 图"
+  },
+  {
+    "id": "showcase/practices/demo/er.tsx",
+    "category": "showcase / practices",
+    "title": "ER 图"
+  },
+  {
+    "id": "showcase/practices/demo/mindmap.ts",
+    "category": "showcase / practices",
+    "title": "思维导图"
+  },
+  {
+    "id": "showcase/practices/demo/bpmn.ts",
+    "category": "showcase / practices",
+    "title": "BPMN"
+  },
+  {
+    "id": "showcase/practices/demo/elk.ts",
+    "category": "showcase / practices",
+    "title": "ELK"
+  },
+  {
+    "id": "showcase/practices/demo/org.ts",
+    "category": "showcase / practices",
+    "title": "组织架构图"
+  },
+  {
+    "id": "showcase/practices/demo/orgchart.ts",
+    "category": "showcase / practices",
+    "title": "组织架构图（自动布局）"
+  },
+  {
+    "id": "showcase/practices/demo/class.ts",
+    "category": "showcase / practices",
+    "title": "UML 类图"
+  },
+  {
+    "id": "showcase/practices/demo/tree.ts",
+    "category": "showcase / practices",
+    "title": "展开/折叠树"
+  },
+  {
+    "id": "showcase/practices/demo/virtualRender.ts",
+    "category": "showcase / practices",
+    "title": "多节点虚拟渲染"
+  },
+  {
+    "id": "showcase/practices/demo/selectionDrag.ts",
+    "category": "showcase / practices",
+    "title": "框选批量拖拽多节点"
+  },
+  {
+    "id": "showcase/practices/demo/timeline.ts",
+    "category": "showcase / practices",
+    "title": "简单时间轴"
+  },
+  {
+    "id": "showcase/practices/demo/complexTimeline.ts",
+    "category": "showcase / practices",
+    "title": "复杂时间轴"
+  }
+]

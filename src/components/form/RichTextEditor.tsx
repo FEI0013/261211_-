@@ -1,0 +1,26 @@
+import { useEffect, useState } from 'react';
+import { EditorContent, useEditor } from '@tiptap/react';
+import StarterKit from '@tiptap/starter-kit';
+import Image from '@tiptap/extension-image';
+import { TableKit } from '@tiptap/extension-table';
+import TextAlign from '@tiptap/extension-text-align';
+import { TextStyleKit } from '@tiptap/extension-text-style';
+import DOMPurify from 'dompurify';
+import { Button } from '../primitives';
+
+const clean = (html: string) => DOMPurify.sanitize(html, { USE_PROFILES: { html: true }, FORBID_TAGS: ['iframe', 'object', 'embed', 'script', 'style', 'form'], ADD_DATA_URI_TAGS: ['img'] });
+export default function RichTextEditor({ value, onChange, label = '富文本内容', disabled }: { value: string; onChange: (html: string) => void; label?: string; disabled?: boolean }) {
+  const [source, setSource] = useState(false), [draft, setDraft] = useState(''), [link, setLink] = useState(''), [error, setError] = useState('');
+  const editor = useEditor({ extensions: [StarterKit.configure({ link: { openOnClick: false } }), Image.configure({ allowBase64: true }), TableKit, TextAlign.configure({ types: ['heading', 'paragraph'] }), TextStyleKit], content: clean(value || '<p></p>'), editable: !disabled, editorProps: { attributes: { role: 'textbox', 'aria-label': label, 'aria-multiline': 'true' } }, onUpdate: ({ editor }) => onChange(clean(editor.getHTML())) });
+  useEffect(() => { if (editor && clean(value || '<p></p>') !== editor.getHTML()) editor.commands.setContent(clean(value || '<p></p>'), { emitUpdate: false }); }, [value, editor]);
+  useEffect(() => { editor?.setEditable(!disabled); }, [disabled, editor]);
+  if (!editor) return <span>正在加载编辑器…</span>;
+  const command = (name: string) => {
+    const chain = editor.chain().focus();
+    switch (name) { case '加粗': chain.toggleBold().run(); break; case '斜体': chain.toggleItalic().run(); break; case '下划线': chain.toggleUnderline().run(); break; case '删除线': chain.toggleStrike().run(); break; case '无序列表': chain.toggleBulletList().run(); break; case '有序列表': chain.toggleOrderedList().run(); break; case '引用': chain.toggleBlockquote().run(); break; case '代码块': chain.toggleCodeBlock().run(); break; case '撤销': chain.undo().run(); break; case '重做': chain.redo().run(); break; case '插入表格': chain.insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run(); break; case '添加行': chain.addRowAfter().run(); break; case '删除表格': chain.deleteTable().run(); break; case '清除格式': chain.unsetAllMarks().clearNodes().run(); }
+  };
+  return <div className="ui-rich-editor"><div className="ui-rich-toolbar">{['加粗', '斜体', '下划线', '删除线', '无序列表', '有序列表', '引用', '代码块', '撤销', '重做', '插入表格', '添加行', '删除表格', '清除格式'].map(name => <Button size="sm" key={name} disabled={disabled || source} onClick={() => command(name)}>{name}</Button>)}<select aria-label="段落样式" disabled={disabled || source} onChange={event => { const level = Number(event.target.value); if (level === 0) editor.chain().focus().setParagraph().run(); else editor.chain().focus().toggleHeading({ level: level as 1 | 2 | 3 }).run(); }}><option value={0}>正文</option><option value={1}>标题 1</option><option value={2}>标题 2</option><option value={3}>标题 3</option></select><select aria-label="文本对齐" disabled={disabled || source} onChange={event => editor.chain().focus().setTextAlign(event.target.value).run()}><option value="left">左对齐</option><option value="center">居中</option><option value="right">右对齐</option><option value="justify">两端对齐</option></select><input type="color" aria-label="文字颜色" disabled={disabled || source} onChange={event => editor.chain().focus().setColor(event.target.value).run()} /><Button size="sm" disabled={disabled} onClick={() => { setDraft(editor.getHTML()); setSource(value => !value); }}>HTML 源码</Button></div>
+    <div className="ui-rich-links"><input aria-label="链接地址" type="url" value={link} placeholder="https://…" disabled={disabled || source} onChange={event => setLink(event.target.value)} /><Button size="sm" disabled={disabled || source} onClick={() => { try { if (!/^https?:\/\//i.test(link)) throw new Error(); new URL(link); editor.chain().focus().setLink({ href: link }).run(); setError(''); } catch { setError('请输入 http / https 链接'); } }}>插入链接</Button><label className="button ui-sm">插入图片<input type="file" accept="image/png,image/jpeg,image/webp,image/gif" disabled={disabled || source} onChange={event => { const file = event.target.files?.[0]; event.target.value = ''; if (!file) return; if (!/^image\/(png|jpeg|webp|gif)$/.test(file.type) || file.size > 2 * 1024 * 1024) { setError('请选择 2 MB 内的 PNG / JPEG / WebP / GIF 图片'); return; } const reader = new FileReader(); reader.onload = () => { if (!editor.isDestroyed) editor.chain().focus().setImage({ src: String(reader.result), alt: file.name }).run(); }; reader.readAsDataURL(file); }} /></label></div>
+    {source ? <div className="ui-rich-source"><textarea aria-label="HTML 源码" disabled={disabled} value={draft} onChange={event => setDraft(event.target.value)} /><Button size="sm" disabled={disabled} onClick={() => { editor.commands.setContent(clean(draft)); onChange(clean(editor.getHTML())); setSource(false); }}>应用 HTML</Button></div> : <EditorContent editor={editor} />}{error && <p className="ui-field-error" role="alert">{error}</p>}
+  </div>;
+}

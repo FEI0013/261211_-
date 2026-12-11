@@ -1,0 +1,962 @@
+{
+  "version": 1,
+  "publicEntry": "src/components/index.ts",
+  "adapterEntry": "src/adapters/index.ts",
+  "theme": "src/theme/tokens.css",
+  "guide": "docs/COMPONENTS.md",
+  "upstream": {
+    "repository": "https://github.com/yangzongzhuan/RuoYi",
+    "commit": "d6708994364bfbb472c96380d6129e24303b3228"
+  },
+  "domains": [
+    {
+      "id": "forms",
+      "status": "ready",
+      "examples": 21
+    },
+    {
+      "id": "tables",
+      "status": "ready",
+      "examples": 32
+    },
+    {
+      "id": "dialogs",
+      "status": "ready",
+      "examples": 3
+    },
+    {
+      "id": "operations",
+      "status": "ready",
+      "examples": 2
+    },
+    {
+      "id": "reports",
+      "status": "ready",
+      "examples": 4
+    },
+    {
+      "id": "icons",
+      "status": "ready",
+      "examples": 2
+    }
+  ],
+  "examples": [
+    {
+      "id": "button",
+      "title": "按钮",
+      "description": "尺寸、状态、加载、分组与下拉操作",
+      "components": [
+        "Button",
+        "DropdownMenu"
+      ],
+      "source": "references/ruoyi/templates/form/button.html",
+      "category": "forms",
+      "route": "/#/forms/button",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "grid",
+      "title": "栅格",
+      "description": "12 列响应式布局、偏移、嵌套与顺序",
+      "components": [
+        "Card"
+      ],
+      "source": "references/ruoyi/templates/form/grid.html",
+      "category": "forms",
+      "route": "/#/forms/grid",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "select",
+      "title": "下拉框",
+      "description": "单选、多选、搜索、禁用选项与联动",
+      "components": [
+        "BusinessForm",
+        "Autocomplete"
+      ],
+      "source": "references/ruoyi/templates/form/select.html",
+      "category": "forms",
+      "route": "/#/forms/select",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "timeline",
+      "title": "时间轴",
+      "description": "动态新增事件、时间与状态展示",
+      "components": [
+        "Timeline"
+      ],
+      "source": "references/ruoyi/templates/form/timeline.html",
+      "category": "forms",
+      "route": "/#/forms/timeline",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "progress_bars",
+      "title": "进度条",
+      "description": "普通、条纹、动画、分段与进度控制",
+      "components": [
+        "Progress"
+      ],
+      "source": "references/ruoyi/templates/form/progress_bars.html",
+      "category": "forms",
+      "route": "/#/forms/progress_bars",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "basic",
+      "title": "基本表单",
+      "description": "基础字段、横向、内联与弹出表单",
+      "components": [
+        "BusinessForm",
+        "FormDialog"
+      ],
+      "source": "references/ruoyi/templates/form/basic.html",
+      "category": "forms",
+      "route": "/#/forms/basic",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "cards",
+      "title": "卡片列表",
+      "description": "搜索、分页、详情与编辑回填",
+      "components": [
+        "Card",
+        "FormDialog"
+      ],
+      "source": "references/ruoyi/templates/form/cards.html",
+      "category": "forms",
+      "route": "/#/forms/cards",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "jasny",
+      "title": "功能扩展",
+      "description": "输入掩码、固定格式与附件预览",
+      "components": [
+        "MaskedInput",
+        "FileUpload"
+      ],
+      "source": "references/ruoyi/templates/form/jasny.html",
+      "category": "forms",
+      "route": "/#/forms/jasny",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "sortable",
+      "title": "拖动排序",
+      "description": "列表内排序、跨分组拖动与键盘替代操作",
+      "components": [
+        "SortableBoard"
+      ],
+      "source": "references/ruoyi/templates/form/sortable.html",
+      "category": "forms",
+      "route": "/#/forms/sortable",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "invoice",
+      "title": "单据打印",
+      "description": "明细计算、预览、打印与保存 PDF",
+      "components": [
+        "PrintPreview"
+      ],
+      "source": "references/ruoyi/templates/form/invoice.html",
+      "category": "forms",
+      "route": "/#/forms/invoice",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "labels_tips",
+      "title": "标签与提示",
+      "description": "徽章、通知、关闭、工具提示与点击提示",
+      "components": [
+        "Badge",
+        "Notice",
+        "Tooltip",
+        "Popover"
+      ],
+      "source": "references/ruoyi/templates/form/labels_tips.html",
+      "category": "forms",
+      "route": "/#/forms/labels_tips",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "tabs_panels",
+      "title": "选项卡与面板",
+      "description": "键盘选项卡、折叠面板与动态内容",
+      "components": [
+        "Tabs",
+        "Accordion",
+        "Card"
+      ],
+      "source": "references/ruoyi/templates/form/tabs_panels.html",
+      "category": "forms",
+      "route": "/#/forms/tabs_panels",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "validate",
+      "title": "表单校验",
+      "description": "必填、格式、数值、重复输入与异步校验",
+      "components": [
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/validate.html",
+      "category": "forms",
+      "route": "/#/forms/validate",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "wizard",
+      "title": "表单向导",
+      "description": "分步校验、返回修改与最终统一提交",
+      "components": [
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/wizard.html",
+      "category": "forms",
+      "route": "/#/forms/wizard",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "upload",
+      "title": "文件上传",
+      "description": "文件选择、拖入、类型/大小校验、预览与移除",
+      "components": [
+        "FileUpload",
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/upload.html",
+      "category": "forms",
+      "route": "/#/forms/upload",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "datetime",
+      "title": "日期和时间",
+      "description": "日期、月份、周、时间、范围与跨字段校验",
+      "components": [
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/datetime.html",
+      "category": "forms",
+      "route": "/#/forms/datetime",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "summernote",
+      "title": "富文本编辑器",
+      "description": "格式、列表、链接、图片、表格与 HTML 源码",
+      "components": [
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/summernote.html",
+      "category": "forms",
+      "route": "/#/forms/summernote",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "duallistbox",
+      "title": "左右互选",
+      "description": "两侧搜索、勾选、批量移入移出",
+      "components": [
+        "Transfer"
+      ],
+      "source": "references/ruoyi/templates/form/duallistbox.html",
+      "category": "forms",
+      "route": "/#/forms/duallistbox",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "autocomplete",
+      "title": "搜索自动补全",
+      "description": "本地/异步候选、键盘选择、取消过时请求",
+      "components": [
+        "Autocomplete"
+      ],
+      "source": "references/ruoyi/templates/form/autocomplete.html",
+      "category": "forms",
+      "route": "/#/forms/autocomplete",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "cxselect",
+      "title": "多级联动下拉",
+      "description": "父级变化清空子级、路径选择与禁用项",
+      "components": [
+        "Cascader",
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/form/cxselect.html",
+      "category": "forms",
+      "route": "/#/forms/cxselect",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "localrefresh",
+      "title": "局部刷新",
+      "description": "独立加载、错误重试与保留其他区域输入",
+      "components": [
+        "AsyncPanel"
+      ],
+      "source": "references/ruoyi/templates/form/localrefresh.html",
+      "category": "forms",
+      "route": "/#/forms/localrefresh",
+      "status": "react-equivalent",
+      "entry": "src/examples/forms/FormGallery.tsx"
+    },
+    {
+      "id": "search",
+      "title": "查询条件",
+      "description": "关键词、字段条件与每列表头筛选",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/search.html",
+      "category": "tables",
+      "route": "/#/tables/search",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "footer",
+      "title": "数据汇总",
+      "description": "筛选结果、本页、已选记录的汇总",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/footer.html",
+      "category": "tables",
+      "route": "/#/tables/footer",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "groupHeader",
+      "title": "组合表头",
+      "description": "通过列配置组合分组表头",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/groupHeader.html",
+      "category": "tables",
+      "route": "/#/tables/groupHeader",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "export",
+      "title": "表格导出",
+      "description": "筛选结果与勾选记录导出 XLSX",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/export.html",
+      "category": "tables",
+      "route": "/#/tables/export",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "textSearch",
+      "title": "全文索引",
+      "description": "搜索全部字段，包含隐藏与派生列",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/textSearch.html",
+      "category": "tables",
+      "route": "/#/tables/textSearch",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "exportSelected",
+      "title": "导出选择列",
+      "description": "选择导出字段与字段顺序",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/exportSelected.html",
+      "category": "tables",
+      "route": "/#/tables/exportSelected",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "remember",
+      "title": "翻页记住选择",
+      "description": "稳定 ID 跨分页、排序和筛选保留勾选",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/remember.html",
+      "category": "tables",
+      "route": "/#/tables/remember",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "cookie",
+      "title": "表格保存状态",
+      "description": "列布局、筛选、排序、分页与选择记忆",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/cookie.html",
+      "category": "tables",
+      "route": "/#/tables/cookie",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "pageGo",
+      "title": "跳转指定页",
+      "description": "页码输入、分页大小与越界修正",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/pageGo.html",
+      "category": "tables",
+      "route": "/#/tables/pageGo",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "params",
+      "title": "自定义查询参数",
+      "description": "查询配置在适配器层接入服务",
+      "components": [
+        "BusinessTable",
+        "BusinessForm"
+      ],
+      "source": "references/ruoyi/templates/table/params.html",
+      "category": "tables",
+      "route": "/#/tables/params",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "multi",
+      "title": "多个表格",
+      "description": "独立数据、视图存储、活动表格与快捷键",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/multi.html",
+      "category": "tables",
+      "route": "/#/tables/multi",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "button",
+      "title": "按钮加载表格",
+      "description": "按需加载、重新加载与草稿保护",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/button.html",
+      "category": "tables",
+      "route": "/#/tables/button",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "data",
+      "title": "直接加载数据",
+      "description": "通过标准加载接口传入本地或远端数据",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/data.html",
+      "category": "tables",
+      "route": "/#/tables/data",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "fixedColumns",
+      "title": "冻结列",
+      "description": "冻结左侧任意数量列",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/fixedColumns.html",
+      "category": "tables",
+      "route": "/#/tables/fixedColumns",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "event",
+      "title": "自定义事件",
+      "description": "单元格、表头、勾选和保存事件",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/event.html",
+      "category": "tables",
+      "route": "/#/tables/event",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "headerStyle",
+      "title": "表头格式化",
+      "description": "标题、单位、分组和强调配置",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/headerStyle.html",
+      "category": "tables",
+      "route": "/#/tables/headerStyle",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "detail",
+      "title": "细节视图",
+      "description": "稳定记录详情与只读字段",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/detail.html",
+      "category": "tables",
+      "route": "/#/tables/detail",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "child",
+      "title": "父子视图",
+      "description": "子项新增、编辑、删除与共同历史",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/child.html",
+      "category": "tables",
+      "route": "/#/tables/child",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "image",
+      "title": "图片预览",
+      "description": "缩略图、大图、导航、缩放与旋转",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/image.html",
+      "category": "tables",
+      "route": "/#/tables/image",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "curd",
+      "title": "动态增删改查",
+      "description": "新增、编辑、批量删除与数据回填",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/curd.html",
+      "category": "tables",
+      "route": "/#/tables/curd",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "reorderRows",
+      "title": "行拖拽",
+      "description": "拖动当前页行标调整显示顺序",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/reorderRows.html",
+      "category": "tables",
+      "route": "/#/tables/reorderRows",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "reorderColumns",
+      "title": "列拖拽",
+      "description": "拖动表头调整顺序，按字段定位编辑",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/reorderColumns.html",
+      "category": "tables",
+      "route": "/#/tables/reorderColumns",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "resizable",
+      "title": "列宽拖动",
+      "description": "调整列宽并保留视图",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/resizable.html",
+      "category": "tables",
+      "route": "/#/tables/resizable",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "editable",
+      "title": "行内编辑",
+      "description": "双击、粘贴、填充、校验与撤销重做",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/editable.html",
+      "category": "tables",
+      "route": "/#/tables/editable",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "subdata",
+      "title": "主子表提交",
+      "description": "主表与子项变更在同一事务中校验和保存",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/subdata.html",
+      "category": "tables",
+      "route": "/#/tables/subdata",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "refresh",
+      "title": "自动刷新",
+      "description": "手动/定时刷新，输入或草稿期间暂停",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/refresh.html",
+      "category": "tables",
+      "route": "/#/tables/refresh",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "print",
+      "title": "表格打印",
+      "description": "完整结果预览、指定列与打印范围",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/print.html",
+      "category": "tables",
+      "route": "/#/tables/print",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "dynamicColumns",
+      "title": "动态列",
+      "description": "运行时增加派生字段与显示配置",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/dynamicColumns.html",
+      "category": "tables",
+      "route": "/#/tables/dynamicColumns",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "virtualScroll",
+      "title": "虚拟滚动",
+      "description": "一万行 Canvas 虚拟绘制，不创建一万行 DOM",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/virtualScroll.html",
+      "category": "tables",
+      "route": "/#/tables/virtualScroll",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "customView",
+      "title": "自定义视图分页",
+      "description": "网格与卡片共用筛选、分页、勾选和编辑",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/customView.html",
+      "category": "tables",
+      "route": "/#/tables/customView",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "asynTree",
+      "title": "异步表格树",
+      "description": "按节点请求、缓存、错误重试与节点选择",
+      "components": [
+        "AsyncTreeTable"
+      ],
+      "source": "references/ruoyi/templates/table/asynTree.html",
+      "category": "tables",
+      "route": "/#/tables/asynTree",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "other",
+      "title": "其他操作",
+      "description": "公开实例接口获取记录、选择与控制视图",
+      "components": [
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/table/other.html",
+      "category": "tables",
+      "route": "/#/tables/other",
+      "status": "react-equivalent",
+      "entry": "src/examples/table/TableGallery.tsx"
+    },
+    {
+      "id": "dialog",
+      "title": "模态窗口",
+      "description": "尺寸、全屏、嵌套、异步提交与关闭保护",
+      "components": [
+        "Modal",
+        "FormDialog"
+      ],
+      "source": "references/ruoyi/templates/modal/dialog.html",
+      "category": "dialogs",
+      "route": "/#/dialogs/dialog",
+      "status": "react-equivalent",
+      "entry": "src/examples/dialogs/DialogGallery.tsx"
+    },
+    {
+      "id": "layer",
+      "title": "弹层组件",
+      "description": "信息、确认、输入、通知、加载与页签",
+      "components": [
+        "ModalProvider",
+        "WorkspaceTabs"
+      ],
+      "source": "references/ruoyi/templates/modal/layer.html",
+      "category": "dialogs",
+      "route": "/#/dialogs/layer",
+      "status": "react-equivalent",
+      "entry": "src/examples/dialogs/DialogGallery.tsx"
+    },
+    {
+      "id": "table",
+      "title": "弹层表格",
+      "description": "多选、单选、跨页选择与父窗口回填",
+      "components": [
+        "RecordPicker"
+      ],
+      "source": "references/ruoyi/templates/modal/table.html",
+      "category": "dialogs",
+      "route": "/#/dialogs/table",
+      "status": "react-equivalent",
+      "entry": "src/examples/dialogs/DialogGallery.tsx"
+    },
+    {
+      "id": "table",
+      "title": "表格操作",
+      "description": "新增、修改、删除、详情、导入导出与清空",
+      "components": [
+        "ActionBar",
+        "BusinessTable"
+      ],
+      "source": "references/ruoyi/templates/operate/table.html",
+      "category": "operations",
+      "route": "/#/operations/table",
+      "status": "react-equivalent",
+      "entry": "src/examples/operations/OperationGallery.tsx"
+    },
+    {
+      "id": "other",
+      "title": "其他操作",
+      "description": "异步保存、保留输入、刷新数据与失败重试",
+      "components": [
+        "BusinessForm",
+        "useOperation"
+      ],
+      "source": "references/ruoyi/templates/operate/other.html",
+      "category": "operations",
+      "route": "/#/operations/other",
+      "status": "react-equivalent",
+      "entry": "src/examples/operations/OperationGallery.tsx"
+    },
+    {
+      "id": "echarts",
+      "title": "ECharts 图表",
+      "description": "九类图表、图例、缩放、地图、数据视图与图片导出",
+      "components": [
+        "ReportChart",
+        "ReportDashboard"
+      ],
+      "source": "references/ruoyi/templates/report/echarts.html",
+      "category": "reports",
+      "route": "/#/reports/echarts",
+      "status": "react-equivalent",
+      "entry": "src/examples/reports/ReportGallery.tsx"
+    },
+    {
+      "id": "peity",
+      "title": "Peity 迷你图",
+      "description": "饼图、环形、折线、柱状与动态更新",
+      "components": [
+        "MiniChart"
+      ],
+      "source": "references/ruoyi/templates/report/peity.html",
+      "category": "reports",
+      "route": "/#/reports/peity",
+      "status": "react-equivalent",
+      "entry": "src/examples/reports/ReportGallery.tsx"
+    },
+    {
+      "id": "sparkline",
+      "title": "Sparkline 趋势图",
+      "description": "正负柱、三态、离散、面积与尺寸配置",
+      "components": [
+        "MiniChart"
+      ],
+      "source": "references/ruoyi/templates/report/sparkline.html",
+      "category": "reports",
+      "route": "/#/reports/sparkline",
+      "status": "react-equivalent",
+      "entry": "src/examples/reports/ReportGallery.tsx"
+    },
+    {
+      "id": "metrics",
+      "title": "图表组合",
+      "description": "指标对比、季度销量、访问量、使用率与图表组合",
+      "components": [
+        "ReportDashboard",
+        "MetricCard",
+        "MiniChart"
+      ],
+      "source": "references/ruoyi/templates/report/metrics.html",
+      "category": "reports",
+      "route": "/#/reports/metrics",
+      "status": "react-equivalent",
+      "entry": "src/examples/reports/ReportGallery.tsx"
+    },
+    {
+      "id": "fontawesome",
+      "title": "Font Awesome",
+      "description": "完整图标库、分类搜索、别名兼容与代码复制",
+      "components": [
+        "AppIcon",
+        "IconBrowser",
+        "IconPicker"
+      ],
+      "source": "references/ruoyi/templates/icon/fontawesome.html",
+      "category": "icons",
+      "route": "/#/icons/fontawesome",
+      "status": "react-equivalent",
+      "entry": "src/examples/icons/IconGallery.tsx"
+    },
+    {
+      "id": "glyphicons",
+      "title": "Glyphicons",
+      "description": "本地图标、预览设置、表单选择与菜单接入",
+      "components": [
+        "AppIcon",
+        "IconBrowser",
+        "IconPicker"
+      ],
+      "source": "references/ruoyi/templates/icon/glyphicons.html",
+      "category": "icons",
+      "route": "/#/icons/glyphicons",
+      "status": "react-equivalent",
+      "entry": "src/examples/icons/IconGallery.tsx"
+    }
+  ],
+  "theming": {
+    "name": "HOREY Blue",
+    "version": 6,
+    "definition": "src/theme/blue-theme.json",
+    "guide": "docs/THEME.md",
+    "preview": "/#/theme",
+    "component": "ThemeProvider",
+    "scopeComponent": "BlueThemeScope",
+    "hooks": [
+      "useTheme",
+      "useThemeMode"
+    ],
+    "storageKey": "tablelab:theme:v1",
+    "bootstrap": "src/theme/preference.ts",
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "defaultMode": "light",
+    "scope": "application-with-scoped-overrides",
+    "colorHelpers": [
+      "getBlueGridColors",
+      "getBlueChartColors"
+    ]
+  },
+  "shell": {
+    "entry": "src/App.tsx",
+    "styles": "src/catalog/shell.css",
+    "preference": "src/catalog/useSidebarPreference.ts",
+    "sidebarStorageKey": "horey:sidebar-collapsed:v1",
+    "collapseControl": "sidebar-footer",
+    "collapseStyle": "transparent-blue-outline",
+    "collapseAlignment": {
+      "expanded": "right",
+      "compact": "center"
+    },
+    "widths": {
+      "desktop": 202,
+      "mediumDesktop": 187,
+      "compact": 72
+    },
+    "brandBlock": "header-height",
+    "workspaceCard": false,
+    "builtInMenuCounts": false,
+    "pageHeadings": "screen-reader-only",
+    "compactNavigation": "NavigationMenu.compact",
+    "requestExpand": "onRequestExpand",
+    "mobile": "full-drawer",
+    "fixedHeader": true,
+    "glassHeader": true,
+    "glassSidebar": true,
+    "glassSurface": "nav"
+  },
+  "navigation": {
+    "maxDepth": 4,
+    "component": "NavigationMenu",
+    "definition": "src/catalog/navigation.ts",
+    "guide": "docs/NAVIGATION.md",
+    "example": "/#/navigation",
+    "manifest": "docs/menu-definition.json"
+  }
+}
